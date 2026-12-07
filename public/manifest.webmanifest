@@ -1,0 +1,17 @@
+{
+  "name": "Oya",
+  "short_name": "Oya",
+  "description": "Buy and sell pre-loved and new fashion in Lagos.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#15110e",
+  "theme_color": "#15110e",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

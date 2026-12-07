@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oya, Maintenance page, desktop</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#15110E}
+a{color:#FF7A45}a:hover{color:#FF9466}
+.d-only{display:none !important}
+@media (min-width: 900px){.d-only{display:flex !important}.m-only{display:none !important}}
+@keyframes oya-spin{to{transform:rotate(360deg)}}
+.oya-spin{animation:oya-spin 1.4s linear infinite}
+@media (prefers-reduced-motion: reduce){.oya-spin{animation-duration:4s}}
+</style>
+</helmet>
+<div style="position: relative;  min-height: 900px; box-sizing: border-box; background: #15110E; color: #FDF3E7; font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; font-variant-numeric: tabular-nums; display: flex; flex-direction: column">
+<div style="display: flex; justify-content: center; padding: 20px"><svg viewBox="0 0 400 150" width="96" height="36" role="img" aria-label="Oya" style="flex-shrink: 0; display: block"><g transform="rotate(-7 200 75)"><path d="M50 25 H370 Q385 25 385 40 V110 Q385 125 370 125 H50 L14 75 Z" fill="#FF5A1F"></path><circle cx="92" cy="80" r="27" fill="#15110E"></circle><circle cx="92" cy="80" r="11" fill="#FDF3E7"></circle><path d="M132 60 L150 87 M172 60 L142 118" fill="none" stroke="#15110E" stroke-width="15" stroke-linecap="round"></path><circle cx="205" cy="83" r="17" fill="none" stroke="#15110E" stroke-width="14"></circle><path d="M226 60 V104" fill="none" stroke="#15110E" stroke-width="14" stroke-linecap="round"></path><circle cx="250" cy="100" r="7" fill="#FDF3E7"></circle><path d="M285 84 A11 11 0 1 0 285 97" fill="none" stroke="#15110E" stroke-width="8" stroke-linecap="round"></path><circle cx="305" cy="90" r="11" fill="none" stroke="#15110E" stroke-width="8"></circle><path d="M326 102 V86 M326 91 Q326 80 335 80 Q344 80 344 90 V102 M344 90 Q344 80 353 80 Q362 80 362 90 V102" fill="none" stroke="#15110E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M10 34 Q58 36 95 84" fill="none" stroke="#FDF3E7" stroke-width="5" stroke-linecap="round"></path></g></svg></div><div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 18px; padding: 48px 16px"><div style="width: min(420px, 100%); padding: 28px; border-radius: 16px; background: #FDF3E7; color: #15110E; display: flex; flex-direction: column; align-items: center; gap: 14px"><svg viewBox="0 0 160 110" width="180" height="124" aria-hidden="true" style="display: block"><path d="M6 18 Q34 10 52 44" fill="none" stroke="#15110E" stroke-width="3.5" stroke-linecap="round"></path><g transform="rotate(-8 95 60)"><path d="M48 28 H140 Q150 28 150 38 V82 Q150 92 140 92 H48 L26 60 Z" fill="#FF5A1F"></path><circle cx="52" cy="60" r="7" fill="#FDF3E7"></circle><g transform="translate(82 36) scale(2)" fill="none" stroke="#15110E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"></path></g></g></svg><span style="font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 56px; line-height: 1; color: #D93F0B">Back soon</span><span style="font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 0.16em">BUY IT. SELL IT. OYA.</span></div><h1 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: clamp(28px, 4vw, 40px)">Oya is having a quick tune-up</h1><p style="margin: 0; max-width: 520px; font-size: 17px; line-height: 26px; color: #BDB4A8">We'll be back by <span style="color: #E5B95F">[TIME]</span>. Orders, held payments and delivery codes are safe; riders can still confirm deliveries.</p><div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px"><button style=" box-sizing: border-box; min-height: 48px; padding: 0 18px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; background: #26211C; color: #FDF3E7; border: 1px solid #4D453E; font: 600 16px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; text-decoration: none">Check status</button></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

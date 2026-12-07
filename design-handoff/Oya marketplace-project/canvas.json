@@ -1,0 +1,1308 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 6100,
+      "title": "Design system v2",
+      "page": "phase1"
+    },
+    {
+      "file": "Home.dc.html",
+      "x": 0,
+      "y": 6520,
+      "w": 390,
+      "h": 1960,
+      "title": "01 Home",
+      "page": "phase1",
+      "is_interactive": true
+    },
+    {
+      "file": "Search.dc.html",
+      "x": 470,
+      "y": 6520,
+      "w": 390,
+      "h": 1500,
+      "title": "02 Search results, filters open",
+      "page": "phase1"
+    },
+    {
+      "file": "Listing.dc.html",
+      "x": 940,
+      "y": 6520,
+      "w": 390,
+      "h": 2500,
+      "title": "03 Listing detail",
+      "page": "phase1",
+      "is_interactive": true
+    },
+    {
+      "file": "Storefront.dc.html",
+      "x": 1410,
+      "y": 6520,
+      "w": 390,
+      "h": 1700,
+      "title": "04 Business storefront",
+      "page": "phase1",
+      "is_interactive": true
+    },
+    {
+      "file": "Checkout.dc.html",
+      "x": 1880,
+      "y": 6520,
+      "w": 390,
+      "h": 2140,
+      "title": "05 Checkout",
+      "page": "phase1"
+    },
+    {
+      "file": "Order.dc.html",
+      "x": 2350,
+      "y": 6520,
+      "w": 390,
+      "h": 1760,
+      "title": "06 Order detail (Delivered)",
+      "page": "phase1"
+    },
+    {
+      "file": "Chat.dc.html",
+      "x": 2820,
+      "y": 6520,
+      "w": 390,
+      "h": 1200,
+      "title": "07 Item chat",
+      "page": "phase1"
+    },
+    {
+      "file": "Wallet.dc.html",
+      "x": 3290,
+      "y": 6520,
+      "w": 390,
+      "h": 1640,
+      "title": "08 Seller wallet",
+      "page": "phase1"
+    },
+    {
+      "file": "DesktopHome.dc.html",
+      "x": 0,
+      "y": 9460,
+      "w": 1440,
+      "h": 2700,
+      "title": "Desktop Home",
+      "expand": "fill",
+      "page": "phase1",
+      "is_interactive": true
+    },
+    {
+      "file": "DesktopListing.dc.html",
+      "x": 1520,
+      "y": 9460,
+      "w": 1440,
+      "h": 2000,
+      "title": "Desktop Listing detail",
+      "expand": "fill",
+      "page": "phase1"
+    },
+    {
+      "file": "Welcome.dc.html",
+      "x": 0,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "01 Welcome",
+      "page": "phase2"
+    },
+    {
+      "file": "SignUp.dc.html",
+      "x": 470,
+      "y": 300,
+      "w": 390,
+      "h": 1080,
+      "title": "02 Sign up",
+      "page": "phase2"
+    },
+    {
+      "file": "EmailSent.dc.html",
+      "x": 940,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "03 Email confirmation sent",
+      "page": "phase2"
+    },
+    {
+      "file": "PhoneOTP.dc.html",
+      "x": 1410,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "04 Phone code, wrong code state",
+      "page": "phase2"
+    },
+    {
+      "file": "LogIn.dc.html",
+      "x": 1880,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "05 Log in",
+      "page": "phase2"
+    },
+    {
+      "file": "ForgotPassword.dc.html",
+      "x": 2350,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "06 Forgot password",
+      "page": "phase2"
+    },
+    {
+      "file": "ResetPassword.dc.html",
+      "x": 2820,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "07 Set a new password",
+      "page": "phase2"
+    },
+    {
+      "file": "Onboard1.dc.html",
+      "x": 3290,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "08 Buyer onboarding 1, how buying works",
+      "page": "phase2"
+    },
+    {
+      "file": "Onboard2.dc.html",
+      "x": 3760,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "09 Buyer onboarding 2, Buyer Protection",
+      "page": "phase2"
+    },
+    {
+      "file": "Onboard3.dc.html",
+      "x": 4230,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "10 Buyer onboarding 3, staying safe",
+      "page": "phase2"
+    },
+    {
+      "file": "Interests.dc.html",
+      "x": 4700,
+      "y": 300,
+      "w": 390,
+      "h": 1000,
+      "title": "11 Interests picker",
+      "page": "phase2"
+    },
+    {
+      "file": "BecomeSeller.dc.html",
+      "x": 0,
+      "y": 1800,
+      "w": 390,
+      "h": 1180,
+      "title": "12 Become a seller",
+      "page": "phase2"
+    },
+    {
+      "file": "BusinessDetails.dc.html",
+      "x": 470,
+      "y": 1800,
+      "w": 390,
+      "h": 1720,
+      "title": "13 Business details",
+      "page": "phase2"
+    },
+    {
+      "file": "SellerChecklist.dc.html",
+      "x": 940,
+      "y": 1800,
+      "w": 390,
+      "h": 1000,
+      "title": "14 Seller set-up checklist",
+      "page": "phase2"
+    },
+    {
+      "file": "ListPhotos.dc.html",
+      "x": 0,
+      "y": 3940,
+      "w": 390,
+      "h": 1180,
+      "title": "15 Create listing, step 1 photos",
+      "page": "phase2"
+    },
+    {
+      "file": "ListDetails.dc.html",
+      "x": 470,
+      "y": 3940,
+      "w": 390,
+      "h": 1500,
+      "title": "16 Create listing, step 2 details",
+      "page": "phase2"
+    },
+    {
+      "file": "ListFaults.dc.html",
+      "x": 940,
+      "y": 3940,
+      "w": 390,
+      "h": 1120,
+      "title": "17 Create listing, step 3 known faults",
+      "page": "phase2"
+    },
+    {
+      "file": "ListPrice.dc.html",
+      "x": 1410,
+      "y": 3940,
+      "w": 390,
+      "h": 1340,
+      "title": "18 Create listing, step 4 price and delivery",
+      "page": "phase2"
+    },
+    {
+      "file": "ListReview.dc.html",
+      "x": 1880,
+      "y": 3940,
+      "w": 390,
+      "h": 1240,
+      "title": "19 Review and publish",
+      "page": "phase2"
+    },
+    {
+      "file": "ListLive.dc.html",
+      "x": 2350,
+      "y": 3940,
+      "w": 390,
+      "h": 844,
+      "title": "20 Your item is live",
+      "page": "phase2"
+    },
+    {
+      "file": "ListInReview.dc.html",
+      "x": 2820,
+      "y": 3940,
+      "w": 390,
+      "h": 844,
+      "title": "21 Your item is being reviewed",
+      "page": "phase2"
+    },
+    {
+      "file": "ProhibitedWarning.dc.html",
+      "x": 3290,
+      "y": 3940,
+      "w": 390,
+      "h": 844,
+      "title": "22 Prohibited item warning",
+      "page": "phase2"
+    },
+    {
+      "file": "MyListings.dc.html",
+      "x": 0,
+      "y": 5860,
+      "w": 390,
+      "h": 1140,
+      "title": "23 My listings",
+      "page": "phase2"
+    },
+    {
+      "file": "SellerOrders.dc.html",
+      "x": 470,
+      "y": 5860,
+      "w": 390,
+      "h": 1000,
+      "title": "24 Seller orders",
+      "page": "phase2"
+    },
+    {
+      "file": "Dispatch.dc.html",
+      "x": 940,
+      "y": 5860,
+      "w": 390,
+      "h": 1420,
+      "title": "25 Dispatch an order",
+      "page": "phase2"
+    },
+    {
+      "file": "SellerOrderDetail.dc.html",
+      "x": 1410,
+      "y": 5860,
+      "w": 390,
+      "h": 1480,
+      "title": "26 Seller order detail",
+      "page": "phase2"
+    },
+    {
+      "file": "VerifyID.dc.html",
+      "x": 0,
+      "y": 7760,
+      "w": 390,
+      "h": 1180,
+      "title": "27 Verify ID",
+      "page": "phase2"
+    },
+    {
+      "file": "IDPending.dc.html",
+      "x": 470,
+      "y": 7760,
+      "w": 390,
+      "h": 844,
+      "title": "28 ID check pending",
+      "page": "phase2"
+    },
+    {
+      "file": "IDVerified.dc.html",
+      "x": 940,
+      "y": 7760,
+      "w": 390,
+      "h": 844,
+      "title": "29 ID check verified",
+      "page": "phase2"
+    },
+    {
+      "file": "IDFailed.dc.html",
+      "x": 1410,
+      "y": 7760,
+      "w": 390,
+      "h": 844,
+      "title": "30 ID check failed",
+      "page": "phase2"
+    },
+    {
+      "file": "AddBank.dc.html",
+      "x": 1880,
+      "y": 7760,
+      "w": 390,
+      "h": 980,
+      "title": "31 Add bank account, name mismatch",
+      "page": "phase2"
+    },
+    {
+      "file": "Withdraw.dc.html",
+      "x": 2350,
+      "y": 7760,
+      "w": 390,
+      "h": 844,
+      "title": "32 Withdraw with confirmation",
+      "page": "phase2"
+    },
+    {
+      "file": "WithdrawSuccess.dc.html",
+      "x": 2820,
+      "y": 7760,
+      "w": 390,
+      "h": 844,
+      "title": "33 Withdrawal success",
+      "page": "phase2"
+    },
+    {
+      "file": "Profile.dc.html",
+      "x": 0,
+      "y": 9360,
+      "w": 390,
+      "h": 1300,
+      "title": "34 Profile, own view",
+      "page": "phase2"
+    },
+    {
+      "file": "Notifications.dc.html",
+      "x": 470,
+      "y": 9360,
+      "w": 390,
+      "h": 900,
+      "title": "35 Notification settings",
+      "page": "phase2"
+    },
+    {
+      "file": "Security.dc.html",
+      "x": 940,
+      "y": 9360,
+      "w": 390,
+      "h": 1000,
+      "title": "36 Security",
+      "page": "phase2"
+    },
+    {
+      "file": "EmptyListings.dc.html",
+      "x": 0,
+      "y": 11080,
+      "w": 390,
+      "h": 844,
+      "title": "37 Empty state, no listings",
+      "page": "phase2"
+    },
+    {
+      "file": "EmptyOrders.dc.html",
+      "x": 470,
+      "y": 11080,
+      "w": 390,
+      "h": 844,
+      "title": "38 Empty state, no orders",
+      "page": "phase2"
+    },
+    {
+      "file": "EmptyMessages.dc.html",
+      "x": 940,
+      "y": 11080,
+      "w": 390,
+      "h": 844,
+      "title": "39 Empty state, no messages",
+      "page": "phase2"
+    },
+    {
+      "file": "EmptyFavourites.dc.html",
+      "x": 1410,
+      "y": 11080,
+      "w": 390,
+      "h": 844,
+      "title": "40 Empty state, no favourites",
+      "page": "phase2"
+    },
+    {
+      "file": "EmptySearch.dc.html",
+      "x": 1880,
+      "y": 11080,
+      "w": 390,
+      "h": 844,
+      "title": "41 Empty state, no search results",
+      "page": "phase2"
+    },
+    {
+      "file": "EmptyWallet.dc.html",
+      "x": 2350,
+      "y": 11080,
+      "w": 390,
+      "h": 844,
+      "title": "42 Empty state, wallet at zero",
+      "page": "phase2"
+    },
+    {
+      "file": "MyOrders.dc.html",
+      "x": 0,
+      "y": 300,
+      "w": 390,
+      "h": 980,
+      "title": "My orders",
+      "page": "phase3"
+    },
+    {
+      "file": "OrderAwaiting.dc.html",
+      "x": 470,
+      "y": 300,
+      "w": 390,
+      "h": 1180,
+      "title": "Order, paid and awaiting dispatch",
+      "page": "phase3"
+    },
+    {
+      "file": "OrderShipped.dc.html",
+      "x": 940,
+      "y": 300,
+      "w": 390,
+      "h": 1300,
+      "title": "Order, shipped with delivery code",
+      "page": "phase3"
+    },
+    {
+      "file": "OrderCompleted.dc.html",
+      "x": 1410,
+      "y": 300,
+      "w": 390,
+      "h": 1000,
+      "title": "Order, completed with review prompt",
+      "page": "phase3"
+    },
+    {
+      "file": "OrderCancelled.dc.html",
+      "x": 1880,
+      "y": 300,
+      "w": 390,
+      "h": 1000,
+      "title": "Order, cancelled and refunded",
+      "page": "phase3"
+    },
+    {
+      "file": "Receipt.dc.html",
+      "x": 2350,
+      "y": 300,
+      "w": 390,
+      "h": 960,
+      "title": "Order receipt",
+      "page": "phase3"
+    },
+    {
+      "file": "ReportStep1.dc.html",
+      "x": 0,
+      "y": 2020,
+      "w": 390,
+      "h": 1180,
+      "title": "Report a problem, step 1",
+      "page": "phase3"
+    },
+    {
+      "file": "ReportStep2.dc.html",
+      "x": 470,
+      "y": 2020,
+      "w": 390,
+      "h": 1320,
+      "title": "Report a problem, step 2 evidence",
+      "page": "phase3"
+    },
+    {
+      "file": "ReportStep3.dc.html",
+      "x": 940,
+      "y": 2020,
+      "w": 390,
+      "h": 1000,
+      "title": "Report a problem, step 3 review",
+      "page": "phase3"
+    },
+    {
+      "file": "DisputeOpen.dc.html",
+      "x": 1410,
+      "y": 2020,
+      "w": 390,
+      "h": 1500,
+      "title": "Dispute status, under review",
+      "page": "phase3"
+    },
+    {
+      "file": "DisputeResolved.dc.html",
+      "x": 1880,
+      "y": 2020,
+      "w": 390,
+      "h": 1060,
+      "title": "Dispute status, resolved with partial refund",
+      "page": "phase3"
+    },
+    {
+      "file": "SellerDispute.dc.html",
+      "x": 2350,
+      "y": 2020,
+      "w": 390,
+      "h": 1480,
+      "title": "Seller responds to a dispute",
+      "page": "phase3"
+    },
+    {
+      "file": "LeaveReview.dc.html",
+      "x": 0,
+      "y": 3940,
+      "w": 390,
+      "h": 1080,
+      "title": "Leave a review",
+      "page": "phase3"
+    },
+    {
+      "file": "SellerReviews.dc.html",
+      "x": 470,
+      "y": 3940,
+      "w": 390,
+      "h": 1240,
+      "title": "Reviews on a seller profile",
+      "page": "phase3"
+    },
+    {
+      "file": "Favourites.dc.html",
+      "x": 940,
+      "y": 3940,
+      "w": 390,
+      "h": 1180,
+      "title": "Favourites, saved items",
+      "page": "phase3"
+    },
+    {
+      "file": "Following.dc.html",
+      "x": 1410,
+      "y": 3940,
+      "w": 390,
+      "h": 1160,
+      "title": "Favourites, following sellers",
+      "page": "phase3"
+    },
+    {
+      "file": "NotificationsInbox.dc.html",
+      "x": 1880,
+      "y": 3940,
+      "w": 390,
+      "h": 1200,
+      "title": "Notifications inbox",
+      "page": "phase3"
+    },
+    {
+      "file": "SupportTopics.dc.html",
+      "x": 0,
+      "y": 5600,
+      "w": 390,
+      "h": 844,
+      "title": "Support chat, topic picker",
+      "page": "phase3"
+    },
+    {
+      "file": "SupportChat.dc.html",
+      "x": 470,
+      "y": 5600,
+      "w": 390,
+      "h": 1000,
+      "title": "Support chat thread",
+      "page": "phase3"
+    },
+    {
+      "file": "ReportSheet.dc.html",
+      "x": 940,
+      "y": 5600,
+      "w": 390,
+      "h": 844,
+      "title": "Report sheet, reasons",
+      "page": "phase3"
+    },
+    {
+      "file": "ReportSent.dc.html",
+      "x": 1410,
+      "y": 5600,
+      "w": 390,
+      "h": 844,
+      "title": "Report sheet, confirmation",
+      "page": "phase3"
+    },
+    {
+      "file": "BlockUser.dc.html",
+      "x": 1880,
+      "y": 5600,
+      "w": 390,
+      "h": 844,
+      "title": "Block user confirmation",
+      "page": "phase3"
+    },
+    {
+      "file": "RestrictedBanner.dc.html",
+      "x": 2350,
+      "y": 5600,
+      "w": 390,
+      "h": 844,
+      "title": "Account warning banner",
+      "page": "phase3"
+    },
+    {
+      "file": "TempLimit.dc.html",
+      "x": 2820,
+      "y": 5600,
+      "w": 390,
+      "h": 920,
+      "title": "Account temporarily limited",
+      "page": "phase3"
+    },
+    {
+      "file": "Suspended.dc.html",
+      "x": 3290,
+      "y": 5600,
+      "w": 390,
+      "h": 900,
+      "title": "Account suspended",
+      "page": "phase3"
+    },
+    {
+      "file": "OffPlatform.dc.html",
+      "x": 3760,
+      "y": 5600,
+      "w": 390,
+      "h": 844,
+      "title": "Off-platform payment interstitial",
+      "page": "phase3"
+    },
+    {
+      "file": "WebFees.dc.html",
+      "x": 0,
+      "y": 300,
+      "w": 1440,
+      "h": 1900,
+      "title": "Fees, desktop",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebBuyerProtection.dc.html",
+      "x": 1520,
+      "y": 300,
+      "w": 1440,
+      "h": 2000,
+      "title": "Buyer Protection, desktop",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebProhibited.dc.html",
+      "x": 3040,
+      "y": 300,
+      "w": 1440,
+      "h": 1500,
+      "title": "Prohibited items, desktop",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebSafety.dc.html",
+      "x": 4560,
+      "y": 300,
+      "w": 1440,
+      "h": 1300,
+      "title": "Safety tips, desktop",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebHelp.dc.html",
+      "x": 0,
+      "y": 2720,
+      "w": 1440,
+      "h": 1500,
+      "title": "Help centre, desktop",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebArticle.dc.html",
+      "x": 1520,
+      "y": 2720,
+      "w": 1440,
+      "h": 1400,
+      "title": "Help article template, desktop",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebPolicy.dc.html",
+      "x": 3040,
+      "y": 2720,
+      "w": 1440,
+      "h": 1900,
+      "title": "Policy page template, desktop",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebAbout.dc.html",
+      "x": 4560,
+      "y": 2720,
+      "w": 1440,
+      "h": 1500,
+      "title": "About Oya, desktop",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebNotFound.dc.html",
+      "x": 0,
+      "y": 5040,
+      "w": 1440,
+      "h": 1100,
+      "title": "Custom 404, desktop",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebMaintenance.dc.html",
+      "x": 1520,
+      "y": 5040,
+      "w": 1440,
+      "h": 900,
+      "title": "Maintenance page, desktop",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebFooter.dc.html",
+      "x": 3040,
+      "y": 5040,
+      "w": 1440,
+      "h": 1000,
+      "title": "Footer and cookie banner, desktop",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebFeesM.dc.html",
+      "x": 0,
+      "y": 6560,
+      "w": 390,
+      "h": 2900,
+      "title": "Fees, mobile",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebBuyerProtectionM.dc.html",
+      "x": 470,
+      "y": 6560,
+      "w": 390,
+      "h": 3400,
+      "title": "Buyer Protection, mobile",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebProhibitedM.dc.html",
+      "x": 940,
+      "y": 6560,
+      "w": 390,
+      "h": 2300,
+      "title": "Prohibited items, mobile",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebSafetyM.dc.html",
+      "x": 1410,
+      "y": 6560,
+      "w": 390,
+      "h": 2100,
+      "title": "Safety tips, mobile",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebHelpM.dc.html",
+      "x": 1880,
+      "y": 6560,
+      "w": 390,
+      "h": 2300,
+      "title": "Help centre, mobile",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebArticleM.dc.html",
+      "x": 2350,
+      "y": 6560,
+      "w": 390,
+      "h": 2100,
+      "title": "Help article template, mobile",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebPolicyM.dc.html",
+      "x": 2820,
+      "y": 6560,
+      "w": 390,
+      "h": 2700,
+      "title": "Policy page template, mobile",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebAboutM.dc.html",
+      "x": 3290,
+      "y": 6560,
+      "w": 390,
+      "h": 2500,
+      "title": "About Oya, mobile",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebNotFoundM.dc.html",
+      "x": 3760,
+      "y": 6560,
+      "w": 390,
+      "h": 1200,
+      "title": "Custom 404, mobile",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebMaintenanceM.dc.html",
+      "x": 4230,
+      "y": 6560,
+      "w": 390,
+      "h": 900,
+      "title": "Maintenance page, mobile",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebOfflineM.dc.html",
+      "x": 4700,
+      "y": 6560,
+      "w": 390,
+      "h": 844,
+      "title": "Offline state, mobile",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "WebFooterM.dc.html",
+      "x": 5170,
+      "y": 6560,
+      "w": 390,
+      "h": 1500,
+      "title": "Footer and cookie banner, mobile",
+      "expand": "fill",
+      "page": "phase3web"
+    },
+    {
+      "file": "AdminLogin.dc.html",
+      "x": 0,
+      "y": 300,
+      "w": 1440,
+      "h": 900,
+      "title": "Admin, staff login with two-step verification",
+      "expand": "fill",
+      "page": "phase3admin"
+    },
+    {
+      "file": "AdminDashboard.dc.html",
+      "x": 1520,
+      "y": 300,
+      "w": 1440,
+      "h": 1100,
+      "title": "Admin, dashboard",
+      "expand": "fill",
+      "page": "phase3admin"
+    },
+    {
+      "file": "AdminModeration.dc.html",
+      "x": 3040,
+      "y": 300,
+      "w": 1440,
+      "h": 1000,
+      "title": "Admin, moderation queue",
+      "expand": "fill",
+      "page": "phase3admin"
+    },
+    {
+      "file": "AdminReports.dc.html",
+      "x": 4560,
+      "y": 300,
+      "w": 1440,
+      "h": 900,
+      "title": "Admin, reports queue",
+      "expand": "fill",
+      "page": "phase3admin"
+    },
+    {
+      "file": "AdminDispute.dc.html",
+      "x": 0,
+      "y": 1820,
+      "w": 1440,
+      "h": 1700,
+      "title": "Admin, dispute detail",
+      "expand": "fill",
+      "page": "phase3admin"
+    },
+    {
+      "file": "AdminOrders.dc.html",
+      "x": 1520,
+      "y": 1820,
+      "w": 1440,
+      "h": 1200,
+      "title": "Admin, orders and payments",
+      "expand": "fill",
+      "page": "phase3admin"
+    },
+    {
+      "file": "AdminPayouts.dc.html",
+      "x": 3040,
+      "y": 1820,
+      "w": 1440,
+      "h": 1000,
+      "title": "Admin, payouts (Ops view)",
+      "expand": "fill",
+      "page": "phase3admin"
+    },
+    {
+      "file": "AdminUsers.dc.html",
+      "x": 4560,
+      "y": 1820,
+      "w": 1440,
+      "h": 1200,
+      "title": "Admin, users",
+      "expand": "fill",
+      "page": "phase3admin"
+    },
+    {
+      "file": "AdminSettings.dc.html",
+      "x": 0,
+      "y": 3940,
+      "w": 1440,
+      "h": 1100,
+      "title": "Admin, settings with change confirmation",
+      "expand": "fill",
+      "page": "phase3admin"
+    },
+    {
+      "file": "AdminCatalogue.dc.html",
+      "x": 1520,
+      "y": 3940,
+      "w": 1440,
+      "h": 1200,
+      "title": "Admin, catalogue config",
+      "expand": "fill",
+      "page": "phase3admin"
+    },
+    {
+      "file": "AdminStaff.dc.html",
+      "x": 3040,
+      "y": 3940,
+      "w": 1440,
+      "h": 1100,
+      "title": "Admin, staff and roles",
+      "expand": "fill",
+      "page": "phase3admin"
+    },
+    {
+      "file": "AdminAudit.dc.html",
+      "x": 4560,
+      "y": 3940,
+      "w": 1440,
+      "h": 900,
+      "title": "Admin, audit log",
+      "expand": "fill",
+      "page": "phase3admin"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "t_ds",
+      "x": 0,
+      "y": -300,
+      "w": 240,
+      "maxW": 1440,
+      "text": "Oya design system v2",
+      "kind": "title1",
+      "page": "phase1"
+    },
+    {
+      "id": "t_mobile",
+      "x": 0,
+      "y": 6220,
+      "w": 240,
+      "maxW": 3680,
+      "text": "Mobile screens, 390px",
+      "kind": "title1",
+      "page": "phase1"
+    },
+    {
+      "id": "t_desktop",
+      "x": 0,
+      "y": 9160,
+      "w": 240,
+      "maxW": 2960,
+      "text": "Desktop, 1440px",
+      "kind": "title1",
+      "page": "phase1"
+    },
+    {
+      "id": "p2r0",
+      "x": 0,
+      "y": 0,
+      "w": 240,
+      "maxW": 5090,
+      "text": "Account and onboarding",
+      "kind": "title1",
+      "page": "phase2"
+    },
+    {
+      "id": "p2r1",
+      "x": 0,
+      "y": 1500,
+      "w": 240,
+      "maxW": 1330,
+      "text": "Becoming a seller",
+      "kind": "title1",
+      "page": "phase2"
+    },
+    {
+      "id": "p2r2",
+      "x": 0,
+      "y": 3640,
+      "w": 240,
+      "maxW": 3680,
+      "text": "Listing an item",
+      "kind": "title1",
+      "page": "phase2"
+    },
+    {
+      "id": "p2r3",
+      "x": 0,
+      "y": 5560,
+      "w": 240,
+      "maxW": 1800,
+      "text": "Managing listings and orders",
+      "kind": "title1",
+      "page": "phase2"
+    },
+    {
+      "id": "p2r4",
+      "x": 0,
+      "y": 7460,
+      "w": 240,
+      "maxW": 3210,
+      "text": "Wallet and payouts",
+      "kind": "title1",
+      "page": "phase2"
+    },
+    {
+      "id": "p2r5",
+      "x": 0,
+      "y": 9060,
+      "w": 240,
+      "maxW": 1330,
+      "text": "Account",
+      "kind": "title1",
+      "page": "phase2"
+    },
+    {
+      "id": "p2r6",
+      "x": 0,
+      "y": 10780,
+      "w": 240,
+      "maxW": 2740,
+      "text": "Empty states",
+      "kind": "title1",
+      "page": "phase2"
+    },
+    {
+      "id": "phase3r0",
+      "x": 0,
+      "y": 0,
+      "w": 240,
+      "maxW": 2740,
+      "text": "My orders and order states",
+      "kind": "title1",
+      "page": "phase3"
+    },
+    {
+      "id": "phase3r1",
+      "x": 0,
+      "y": 1720,
+      "w": 240,
+      "maxW": 2740,
+      "text": "Report a problem and disputes",
+      "kind": "title1",
+      "page": "phase3"
+    },
+    {
+      "id": "phase3r2",
+      "x": 0,
+      "y": 3640,
+      "w": 240,
+      "maxW": 2270,
+      "text": "Reviews, favourites and notifications",
+      "kind": "title1",
+      "page": "phase3"
+    },
+    {
+      "id": "phase3r3",
+      "x": 0,
+      "y": 5300,
+      "w": 240,
+      "maxW": 4150,
+      "text": "Trust, safety and support",
+      "kind": "title1",
+      "page": "phase3"
+    },
+    {
+      "id": "phase3webr0",
+      "x": 0,
+      "y": 0,
+      "w": 240,
+      "maxW": 6000,
+      "text": "Desktop, 1440px",
+      "kind": "title1",
+      "page": "phase3web"
+    },
+    {
+      "id": "phase3webr1",
+      "x": 0,
+      "y": 2420,
+      "w": 240,
+      "maxW": 6000,
+      "text": "Desktop, continued",
+      "kind": "title1",
+      "page": "phase3web"
+    },
+    {
+      "id": "phase3webr2",
+      "x": 0,
+      "y": 4740,
+      "w": 240,
+      "maxW": 4480,
+      "text": "Desktop, continued",
+      "kind": "title1",
+      "page": "phase3web"
+    },
+    {
+      "id": "phase3webr3",
+      "x": 0,
+      "y": 6260,
+      "w": 240,
+      "maxW": 5560,
+      "text": "Mobile, 390px",
+      "kind": "title1",
+      "page": "phase3web"
+    },
+    {
+      "id": "phase3adminr0",
+      "x": 0,
+      "y": 0,
+      "w": 240,
+      "maxW": 6000,
+      "text": "Admin: sign in, dashboard, queues",
+      "kind": "title1",
+      "page": "phase3admin"
+    },
+    {
+      "id": "phase3adminr1",
+      "x": 0,
+      "y": 1520,
+      "w": 240,
+      "maxW": 6000,
+      "text": "Admin: disputes, orders, money",
+      "kind": "title1",
+      "page": "phase3admin"
+    },
+    {
+      "id": "phase3adminr2",
+      "x": 0,
+      "y": 3640,
+      "w": 240,
+      "maxW": 6000,
+      "text": "Admin: settings, catalogue, staff, audit",
+      "kind": "title1",
+      "page": "phase3admin"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [
+    {
+      "id": "phase1",
+      "name": "Phase 1 and system"
+    },
+    {
+      "id": "phase2",
+      "name": "Phase 2: accounts and selling"
+    },
+    {
+      "id": "phase3",
+      "name": "Phase 3: after purchase and trust"
+    },
+    {
+      "id": "phase3web",
+      "name": "Phase 3: info and policy pages"
+    },
+    {
+      "id": "phase3admin",
+      "name": "Phase 3: admin panel"
+    }
+  ]
+}

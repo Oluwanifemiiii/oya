@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oya design system</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#15110E}
+a{color:#FF7A45}a:hover{color:#FF9466}
+</style>
+</helmet>
+<div style="width: 1440px; min-height: 6100px; box-sizing: border-box; padding: 80px; background: #15110E; color: #FDF3E7; font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; font-variant-numeric: tabular-nums; display: flex; flex-direction: column; gap: 96px">
+
+<header style="display: flex; justify-content: space-between; align-items: flex-end; gap: 48px; border-bottom: 1px solid #3D3630; padding-bottom: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; gap: 12px">
+<svg viewBox="0 0 400 150" width="192" height="72" role="img" aria-label="Oya.com" style="flex-shrink: 0; display: block"><g transform="rotate(-7 200 75)"><path d="M50 25 H370 Q385 25 385 40 V110 Q385 125 370 125 H50 L14 75 Z" fill="#FF5A1F"></path><circle cx="92" cy="80" r="27" fill="#15110E"></circle><circle cx="92" cy="80" r="11" fill="#FDF3E7"></circle><path d="M132 60 L150 87 M172 60 L142 118" fill="none" stroke="#15110E" stroke-width="15" stroke-linecap="round"></path><circle cx="205" cy="83" r="17" fill="none" stroke="#15110E" stroke-width="14"></circle><path d="M226 60 V104" fill="none" stroke="#15110E" stroke-width="14" stroke-linecap="round"></path><circle cx="250" cy="100" r="7" fill="#FDF3E7"></circle><path d="M285 84 A11 11 0 1 0 285 97" fill="none" stroke="#15110E" stroke-width="8" stroke-linecap="round"></path><circle cx="305" cy="90" r="11" fill="none" stroke="#15110E" stroke-width="8"></circle><path d="M326 102 V86 M326 91 Q326 80 335 80 Q344 80 344 90 V102 M344 90 Q344 80 353 80 Q362 80 362 90 V102" fill="none" stroke="#15110E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M10 34 Q58 36 95 84" fill="none" stroke="#FDF3E7" stroke-width="5" stroke-linecap="round"></path></g></svg>
+
+</div>
+<h1 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 64px; line-height: 1.02; letter-spacing: -0.03em; max-width: 820px">Design system, v2: The Tag</h1>
+<p style="margin: 0; font-size: 18px; line-height: 28px; color: #BDB4A8; max-width: 720px">Buy and sell pre-loved fashion in Lagos. Your money is held until your order arrives. These tokens and components serve every Oya screen on mobile and desktop.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 20px; color: #9C9387; max-width: 360px">
+<span>Phase 2: colours, logo and tag motif from the client logo file. Display face changed to Jost.</span>
+<span>Product photos are drawn as plain-backdrop placeholders. All names, prices and counts are sample data.</span>
+</div>
+</header>
+
+
+<section style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #9C9387">00 Brand</span>
+<h2 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 36px; letter-spacing: -0.02em">The Tag</h2>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #BDB4A8; max-width: 820px">An orange price tag on a string, with the "o" of the wordmark as its eyelet. The lockup is redrawn as vector from the client file so it stays sharp on dark headers. The wordmark is artwork, never typed in a UI font.</p>
+</div>
+<div style="display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr); gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 28px; border-radius: 12px; background: #FDF3E7"><div style="height: 220px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px"><svg viewBox="0 0 400 150" width="293" height="110" role="img" aria-label="Oya.com" style="flex-shrink: 0; display: block"><g transform="rotate(-7 200 75)"><path d="M50 25 H370 Q385 25 385 40 V110 Q385 125 370 125 H50 L14 75 Z" fill="#FF5A1F"></path><circle cx="92" cy="80" r="27" fill="#15110E"></circle><circle cx="92" cy="80" r="11" fill="#FDF3E7"></circle><path d="M132 60 L150 87 M172 60 L142 118" fill="none" stroke="#15110E" stroke-width="15" stroke-linecap="round"></path><circle cx="205" cy="83" r="17" fill="none" stroke="#15110E" stroke-width="14"></circle><path d="M226 60 V104" fill="none" stroke="#15110E" stroke-width="14" stroke-linecap="round"></path><circle cx="250" cy="100" r="7" fill="#FDF3E7"></circle><path d="M285 84 A11 11 0 1 0 285 97" fill="none" stroke="#15110E" stroke-width="8" stroke-linecap="round"></path><circle cx="305" cy="90" r="11" fill="none" stroke="#15110E" stroke-width="8"></circle><path d="M326 102 V86 M326 91 Q326 80 335 80 Q344 80 344 90 V102 M344 90 Q344 80 353 80 Q362 80 362 90 V102" fill="none" stroke="#15110E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M10 34 Q58 36 95 84" fill="none" stroke="#15110E" stroke-width="5" stroke-linecap="round"></path></g></svg><span style="font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 500; font-size: 15px; letter-spacing: 0.16em; color: #15110E">BUY IT. SELL IT. OYA.</span></div><p style="margin: 0; font-size: 13px; line-height: 20px; color: #5C5249">On cream: the home of the logo. Welcome screen, marketing, packaging.</p></div>
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 28px; border-radius: 12px; background: #1D1915"><div style="height: 220px; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 400 150" width="224" height="84" role="img" aria-label="Oya.com" style="flex-shrink: 0; display: block"><g transform="rotate(-7 200 75)"><path d="M50 25 H370 Q385 25 385 40 V110 Q385 125 370 125 H50 L14 75 Z" fill="#FF5A1F"></path><circle cx="92" cy="80" r="27" fill="#15110E"></circle><circle cx="92" cy="80" r="11" fill="#FDF3E7"></circle><path d="M132 60 L150 87 M172 60 L142 118" fill="none" stroke="#15110E" stroke-width="15" stroke-linecap="round"></path><circle cx="205" cy="83" r="17" fill="none" stroke="#15110E" stroke-width="14"></circle><path d="M226 60 V104" fill="none" stroke="#15110E" stroke-width="14" stroke-linecap="round"></path><circle cx="250" cy="100" r="7" fill="#FDF3E7"></circle><path d="M285 84 A11 11 0 1 0 285 97" fill="none" stroke="#15110E" stroke-width="8" stroke-linecap="round"></path><circle cx="305" cy="90" r="11" fill="none" stroke="#15110E" stroke-width="8"></circle><path d="M326 102 V86 M326 91 Q326 80 335 80 Q344 80 344 90 V102 M344 90 Q344 80 353 80 Q362 80 362 90 V102" fill="none" stroke="#15110E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M10 34 Q58 36 95 84" fill="none" stroke="#FDF3E7" stroke-width="5" stroke-linecap="round"></path></g></svg></div><p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">On ink: app and web headers at 30 to 40px tall. The string turns cream so it stays visible.</p></div>
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 28px; border-radius: 12px; background: #1D1915"><div style="height: 220px; display: flex; align-items: center; justify-content: center; gap: 20px"><svg viewBox="0 0 100 100" width="96" height="96" role="img" aria-label="Oya app icon" style="flex-shrink: 0; display: block"><rect x="0" y="0" width="100" height="100" rx="22" fill="#FF5A1F"></rect><path d="M4 4 Q30 8 52 50" fill="none" stroke="#15110E" stroke-width="4.5" stroke-linecap="round"></path><circle cx="56" cy="56" r="25" fill="#15110E"></circle><circle cx="56" cy="56" r="10" fill="#FDF3E7"></circle><path d="M51 48 L57 58" fill="none" stroke="#15110E" stroke-width="4.5" stroke-linecap="round"></path></svg><svg viewBox="0 0 100 100" width="56" height="56" role="img" aria-label="Oya app icon" style="flex-shrink: 0; display: block"><rect x="0" y="0" width="100" height="100" rx="22" fill="#FF5A1F"></rect><path d="M4 4 Q30 8 52 50" fill="none" stroke="#15110E" stroke-width="4.5" stroke-linecap="round"></path><circle cx="56" cy="56" r="25" fill="#15110E"></circle><circle cx="56" cy="56" r="10" fill="#FDF3E7"></circle><path d="M51 48 L57 58" fill="none" stroke="#15110E" stroke-width="4.5" stroke-linecap="round"></path></svg><svg viewBox="0 0 100 100" width="32" height="32" role="img" aria-label="Oya app icon" style="flex-shrink: 0; display: block"><rect x="0" y="0" width="100" height="100" rx="22" fill="#FF5A1F"></rect><path d="M4 4 Q30 8 52 50" fill="none" stroke="#15110E" stroke-width="4.5" stroke-linecap="round"></path><circle cx="56" cy="56" r="25" fill="#15110E"></circle><circle cx="56" cy="56" r="10" fill="#FDF3E7"></circle><path d="M51 48 L57 58" fill="none" stroke="#15110E" stroke-width="4.5" stroke-linecap="round"></path></svg></div><p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">App icon: the eyelet on an orange rounded square. Also the favicon and install prompt icon.</p></div>
+</div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 28px; border-radius: 12px; background: #1D1915"><span style="font-size: 14px; font-weight: 600">Browser tab and install prompt</span><div style="display: flex; flex-direction: column; gap: 16px"><div style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px; border-radius: 8px 8px 0 0; background: #302A24; width: 260px"><svg viewBox="0 0 100 100" width="16" height="16" role="img" aria-label="Favicon" style="flex-shrink: 0; display: block"><rect x="0" y="0" width="100" height="100" rx="22" fill="#FF5A1F"></rect><path d="M4 4 Q30 8 52 50" fill="none" stroke="#15110E" stroke-width="4.5" stroke-linecap="round"></path><circle cx="56" cy="56" r="25" fill="#15110E"></circle><circle cx="56" cy="56" r="10" fill="#FDF3E7"></circle><path d="M51 48 L57 58" fill="none" stroke="#15110E" stroke-width="4.5" stroke-linecap="round"></path></svg><span style="font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Oya · Buy and sell fashion in Lagos</span></div><div style="display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 12px; background: #302A24; box-shadow: 0 12px 32px rgba(0,0,0,0.5); max-width: 360px"><svg viewBox="0 0 100 100" width="44" height="44" role="img" aria-label="Oya app icon" style="flex-shrink: 0; display: block"><rect x="0" y="0" width="100" height="100" rx="22" fill="#FF5A1F"></rect><path d="M4 4 Q30 8 52 50" fill="none" stroke="#15110E" stroke-width="4.5" stroke-linecap="round"></path><circle cx="56" cy="56" r="25" fill="#15110E"></circle><circle cx="56" cy="56" r="10" fill="#FDF3E7"></circle><path d="M51 48 L57 58" fill="none" stroke="#15110E" stroke-width="4.5" stroke-linecap="round"></path></svg><div style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 600">Add Oya to your home screen</span><span style="font-size: 13px; color: #BDB4A8">Opens faster and uses less data</span></div><button style=" box-sizing: border-box; min-height: 44px; padding: 0 18px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; background: #FF5A1F; color: #15110E; border: 0; font: 600 16px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; text-decoration: none; padding: 0 14px; font-size: 14px">Install</button></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 28px; border-radius: 12px; background: #1D1915"><span style="font-size: 14px; font-weight: 600">Loading: the eyelet turns</span><div style="display: flex; align-items: center; gap: 20px; height: 120px"><span role="status" aria-label="Loading" style="width: 64px; height: 64px; border-radius: 50%; background: #FF5A1F; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg viewBox="0 0 100 100" width="50" height="50" aria-hidden="true" class="oya-spin"><circle cx="50" cy="50" r="40" fill="#15110E"></circle><circle cx="50" cy="50" r="16" fill="#FDF3E7"></circle><path d="M43 38 L52 54" fill="none" stroke="#15110E" stroke-width="7" stroke-linecap="round"></path></svg></span><span role="status" aria-label="Loading" style="width: 40px; height: 40px; border-radius: 50%; background: #FF5A1F; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg viewBox="0 0 100 100" width="31" height="31" aria-hidden="true" class="oya-spin"><circle cx="50" cy="50" r="40" fill="#15110E"></circle><circle cx="50" cy="50" r="16" fill="#FDF3E7"></circle><path d="M43 38 L52 54" fill="none" stroke="#15110E" stroke-width="7" stroke-linecap="round"></path></svg></span><span role="status" aria-label="Loading" style="width: 24px; height: 24px; border-radius: 50%; background: #FF5A1F; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg viewBox="0 0 100 100" width="19" height="19" aria-hidden="true" class="oya-spin"><circle cx="50" cy="50" r="40" fill="#15110E"></circle><circle cx="50" cy="50" r="16" fill="#FDF3E7"></circle><path d="M43 38 L52 54" fill="none" stroke="#15110E" stroke-width="7" stroke-linecap="round"></path></svg></span></div><p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">One slow turn every 1.4s; 4s when the phone asks for reduced motion. Never more than one on screen. Skeletons still handle feeds.</p></div>
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 28px; border-radius: 12px; background: #1D1915"><span style="font-size: 14px; font-weight: 600">Source file</span><img src="./assets/9cf43abdf929458e2c2e5dc93bd1c229.jpg" alt="Client logo file: The Tag, oya.com on an orange price tag, with tagline Buy it. Sell it. Oya." style="width: 100%; border-radius: 8px; display: block"><p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">Colours sampled from it: orange #FF5A20, cream #FDF3E7 to #FEF4E8, ink #15110E.</p></div>
+</div>
+<div style="display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 28px; border-radius: 12px; background: #1D1915"><span style="font-size: 14px; font-weight: 600">Tag motif, used sparingly</span><div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; align-items: start"><div style="display: flex; flex-direction: column; gap: 10px"><span style="display: inline-flex; align-items: center; align-self: flex-start; height: 34px; padding: 0 12px 0 22px; border-radius: 0 6px 6px 0; background: radial-gradient(circle at 13px 50%, #15110E 3px, transparent 3.5px), #FF5A1F; color: #15110E; font-size: 18px; font-weight: 600; clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%)">₦22,000</span><p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">Price on listing detail only. Cards keep plain orange text.</p></div><div style="display: flex; flex-direction: column; gap: 10px"><div style="display: flex; flex-direction: column; gap: 8px"><span style="display: inline-flex; align-items: center; align-self: flex-start; height: 26px; padding: 0 9px 0 19px; border-radius: 0 4px 4px 0; background: radial-gradient(circle at 11px 50%, #15110E 2.5px, transparent 3px), #302A24; color: #FDF3E7; font-size: 13px; font-weight: 500; clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%)">New with tags</span><span style="display: inline-flex; align-items: center; align-self: flex-start; height: 26px; padding: 0 9px 0 19px; border-radius: 0 4px 4px 0; background: radial-gradient(circle at 11px 50%, #15110E 2.5px, transparent 3px), #302A24; color: #FDF3E7; font-size: 13px; font-weight: 500; clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%)">Good</span></div><p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">Condition labels, everywhere they appear.</p></div><div style="display: flex; flex-direction: column; gap: 10px"><span style="position: relative; width: 120px; height: 150px; flex-shrink: 0; border-radius: 10px; overflow: hidden; background: #D6CBB8; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 100 100" style="width: 60%; height: 60%" aria-hidden="true"><path d="M30 16 L44 12 L50 50 L56 12 L70 16 L84 30 L80 90 L62 90 L60 92 L40 92 L38 90 L20 90 L16 30 Z" fill="#6B4A2A"></path></svg><span style="position: absolute; left: 0; top: 14px; height: 30px; display: flex; align-items: center; padding: 0 12px 0 10px; background: #FDF3E7; color: #15110E; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%)">Sold</span></span><p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">Sold overlay, cream tag pointing in from the edge.</p></div><div style="display: flex; flex-direction: column; gap: 10px; align-items: flex-start"><span style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11px; font-weight: 600"><span style="width: 58px; height: 36px; box-sizing: border-box; padding-left: 10px; border-radius: 0 8px 8px 0; display: flex; align-items: center; justify-content: center; color: #15110E; background: radial-gradient(circle at 11px 50%, #15110E 2.5px, transparent 3px), #FF5A1F; clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 5v14M5 12h14"></path></svg></span>Sell</span><p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">The Sell tab. The tag end points into the app.</p></div></div><p style="margin: 0; font-size: 13px; line-height: 20px; color: #BDB4A8">Not on buttons, chips, cards or banners. The string only appears in the logo and in empty-state art.</p></div>
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 28px; border-radius: 12px; background: #FDF3E7"><span style="font-size: 14px; font-weight: 600; color: #15110E">Cream moments</span><div style="display: flex; align-items: center; gap: 16px"><svg viewBox="0 0 160 110" width="140" height="96" aria-hidden="true" style="display: block"><path d="M6 18 Q34 10 52 44" fill="none" stroke="#15110E" stroke-width="3.5" stroke-linecap="round"></path><g transform="rotate(-8 95 60)"><path d="M48 28 H140 Q150 28 150 38 V82 Q150 92 140 92 H48 L26 60 Z" fill="#FF5A1F"></path><circle cx="52" cy="60" r="7" fill="#FDF3E7"></circle><g transform="translate(82 36) scale(2)" fill="none" stroke="#15110E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></g></g></svg><div style="display: flex; flex-direction: column; gap: 6px; color: #15110E"><span style="font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 22px">No favourites yet</span><span style="font-size: 14px; line-height: 20px; color: #5C5249">Empty states, onboarding cards, the Sell entry and seller milestones.</span></div></div><p style="margin: 0; font-size: 13px; line-height: 20px; color: #5C5249">Ink text on cream (17:1). Secondary #5C5249 (7:1). Deep orange #D93F0B only at 24px+ or 18px bold (4.1:1). Orange fills on cream are for art, not text or buttons; buttons on cream are ink.</p></div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #9C9387">01 Colour</span>
+<h2 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 36px; letter-spacing: -0.02em">Tokens</h2>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #BDB4A8; max-width: 760px">Ink black base with three lighter surface steps, Cream for light cards. Orange is the only accent: primary actions, prices, the active tab and key status moments. It never fills large areas. Text on Oya orange is always Ink black (6.0:1); white or cream on orange fails AA. Deep orange is for orange text on Cream, at large sizes only.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px">
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 14px; font-weight: 600; color: #FDF3E7">{{g.name}}</span>
+<sc-for list="{{g.items}}" as="c" hint-placeholder-count="4">
+<div style="display: flex; align-items: center; gap: 12px; background: #1D1915; border: 1px solid #302A24; border-radius: 10px; padding: 10px">
+<div style="width: 48px; height: 48px; border-radius: 8px; flex-shrink: 0; box-shadow: inset 0 0 0 1px rgba(244,240,234,0.12); background: {{c.hex}}"></div>
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+<span style="font-size: 14px; font-weight: 500">{{c.token}}</span>
+<span style="font-size: 12px; color: #9C9387">{{c.hex}} · {{c.use}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section style="display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 64px">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #9C9387">02 Type</span>
+<h2 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 36px; letter-spacing: -0.02em">Jost over IBM Plex Sans</h2>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #BDB4A8">Jost replaces Bricolage Grotesque for headings. Its round o and single-storey a sit calmly beside the rounded wordmark instead of competing with it, and it echoes the tagline lettering. Plex Sans stays for everything else, with tabular figures so ₦ amounts line up.</p>
+</div>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #302A24">
+<sc-for list="{{type}}" as="t" hint-placeholder-count="8">
+<div style="display: grid; grid-template-columns: 170px minmax(0, 1fr); align-items: baseline; gap: 24px; padding: 16px 0; border-bottom: 1px solid #302A24">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 14px; font-weight: 500">{{t.name}}</span>
+<span style="font-size: 12px; color: #9C9387">{{t.spec}}</span>
+</div>
+<span style="{{t.style}}">{{t.sample}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #9C9387">03 Spacing, 8pt grid</span>
+<sc-for list="{{space}}" as="s" hint-placeholder-count="8">
+<div style="display: grid; grid-template-columns: 64px 48px minmax(0, 1fr); align-items: center; gap: 16px">
+<span style="font-size: 14px; font-weight: 500">{{s.token}}</span>
+<span style="font-size: 12px; color: #9C9387">{{s.px}}px</span>
+<div style="height: 12px; border-radius: 2px; background: #FF5A1F; width: {{s.px}}px"></div>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #9C9387">04 Radius</span>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 64px; background: #302A24; border-radius: 6px"></div><span style="font-size: 12px; color: #BDB4A8">r-sm 6 · buttons, tags</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 64px; background: #302A24; border-radius: 8px"></div><span style="font-size: 12px; color: #BDB4A8">r-md 8 · inputs, chips</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 64px; background: #302A24; border-radius: 12px"></div><span style="font-size: 12px; color: #BDB4A8">r-lg 12 · cards</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 64px; background: #302A24; border-radius: 16px 16px 0 0"></div><span style="font-size: 12px; color: #BDB4A8">r-sheet 16 · top only</span></div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #9C9387">05 Elevation</span>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #BDB4A8">On dark, height reads as a lighter surface first, shadow second.</p>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding: 20px; background: #15110E; border: 1px solid #302A24; border-radius: 12px">
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 72px; border-radius: 10px; background: #15110E; border: 1px solid #3D3630"></div><span style="font-size: 12px; color: #BDB4A8">e0 page</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 72px; border-radius: 10px; background: #1D1915"></div><span style="font-size: 12px; color: #BDB4A8">e1 card</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 72px; border-radius: 10px; background: #26211C; box-shadow: 0 4px 12px rgba(0,0,0,0.35)"></div><span style="font-size: 12px; color: #BDB4A8">e2 raised</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 72px; border-radius: 10px; background: #302A24; box-shadow: 0 12px 32px rgba(0,0,0,0.5)"></div><span style="font-size: 12px; color: #BDB4A8">e3 sheet, toast</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #9C9387">06 Actions and inputs</span>
+<h2 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 36px; letter-spacing: -0.02em">Buttons, fields, chips</h2>
+</div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 16px; background: #1D1915; border-radius: 12px; padding: 32px">
+<div style="display: grid; grid-template-columns: 110px repeat(3, minmax(0, 1fr)); gap: 12px; font-size: 12px; color: #9C9387"><span></span><span>Default</span><span>Pressed</span><span>Disabled</span></div>
+<div style="display: grid; grid-template-columns: 110px repeat(3, minmax(0, 1fr)); gap: 12px; align-items: center">
+<span style="font-size: 14px; color: #BDB4A8">Primary</span>
+<button style="height: 48px; border: 0; border-radius: 6px; background: #FF5A1F; color: #15110E; font: 600 16px 'IBM Plex Sans', sans-serif">Buy now</button>
+<button style="height: 48px; border: 0; border-radius: 6px; background: #E5500F; color: #15110E; font: 600 16px 'IBM Plex Sans', sans-serif">Buy now</button>
+<button disabled="" style="height: 48px; border: 0; border-radius: 6px; background: #302A24; color: #6E675F; font: 600 16px 'IBM Plex Sans', sans-serif">Buy now</button>
+</div>
+<div style="display: grid; grid-template-columns: 110px repeat(3, minmax(0, 1fr)); gap: 12px; align-items: center">
+<span style="font-size: 14px; color: #BDB4A8">Secondary</span>
+<button style="height: 48px; border: 1px solid #4D453E; border-radius: 6px; background: #26211C; color: #FDF3E7; font: 600 16px 'IBM Plex Sans', sans-serif">Message seller</button>
+<button style="height: 48px; border: 1px solid #5A544D; border-radius: 6px; background: #302A24; color: #FDF3E7; font: 600 16px 'IBM Plex Sans', sans-serif">Message seller</button>
+<button disabled="" style="height: 48px; border: 1px solid #302A24; border-radius: 6px; background: #1D1915; color: #6E675F; font: 600 16px 'IBM Plex Sans', sans-serif">Message seller</button>
+</div>
+<div style="display: grid; grid-template-columns: 110px repeat(3, minmax(0, 1fr)); gap: 12px; align-items: center">
+<span style="font-size: 14px; color: #BDB4A8">Ghost</span>
+<button style="height: 48px; border: 0; border-radius: 6px; background: transparent; color: #FF7A45; font: 600 16px 'IBM Plex Sans', sans-serif">See all</button>
+<button style="height: 48px; border: 0; border-radius: 6px; background: rgba(255,90,31,0.12); color: #FF7A45; font: 600 16px 'IBM Plex Sans', sans-serif">See all</button>
+<button disabled="" style="height: 48px; border: 0; border-radius: 6px; background: transparent; color: #6E675F; font: 600 16px 'IBM Plex Sans', sans-serif">See all</button>
+</div>
+<div style="display: grid; grid-template-columns: 110px repeat(3, minmax(0, 1fr)); gap: 12px; align-items: center">
+<span style="font-size: 14px; color: #BDB4A8">Destructive</span>
+<button style="height: 48px; border: 1px solid #F08273; border-radius: 6px; background: transparent; color: #F08273; font: 600 16px 'IBM Plex Sans', sans-serif">Report a problem</button>
+<button style="height: 48px; border: 1px solid #F08273; border-radius: 6px; background: rgba(240,130,115,0.14); color: #F08273; font: 600 16px 'IBM Plex Sans', sans-serif">Report a problem</button>
+<button disabled="" style="height: 48px; border: 1px solid #302A24; border-radius: 6px; background: transparent; color: #6E675F; font: 600 16px 'IBM Plex Sans', sans-serif">Report a problem</button>
+</div>
+<p style="margin: 8px 0 0; font-size: 13px; line-height: 20px; color: #9C9387">Height 48 (44 minimum). Radius 6. Full-width on mobile action bars. One primary per view.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 20px; background: #1D1915; border-radius: 12px; padding: 32px">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="ds-in1" style="font-size: 14px; font-weight: 500; color: #FDF3E7">Street address</label>
+<input id="ds-in1" value="" placeholder="e.g. 14 Herbert Macaulay Way" style="height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 1px solid #3D3630; background: #26211C; color: #FDF3E7; font: 400 16px 'IBM Plex Sans', sans-serif">
+<span style="font-size: 12px; color: #9C9387">Default</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="ds-in2" style="font-size: 14px; font-weight: 500; color: #FDF3E7">Nearest landmark</label>
+<input id="ds-in2" value="Opposite Yaba Market" style="height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 2px solid #FF5A1F; background: #26211C; color: #FDF3E7; font: 400 16px 'IBM Plex Sans', sans-serif">
+<span style="font-size: 12px; color: #9C9387">Focused</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="ds-in3" style="font-size: 14px; font-weight: 500; color: #FDF3E7">Receiver's phone</label>
+<input id="ds-in3" value="0803 412" style="height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 2px solid #F08273; background: #26211C; color: #FDF3E7; font: 400 16px 'IBM Plex Sans', sans-serif">
+<span style="font-size: 12px; color: #F08273">Enter an 11-digit number, e.g. 0803 412 7781</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="ds-in4" style="font-size: 14px; font-weight: 500; color: #6E675F">Promo code</label>
+<input id="ds-in4" disabled="" value="" placeholder="Not available" style="height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 1px solid #302A24; background: #1D1915; color: #6E675F; font: 400 16px 'IBM Plex Sans', sans-serif">
+<span style="font-size: 12px; color: #9C9387">Disabled</span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="ds-sel" style="font-size: 14px; font-weight: 500">State</label>
+<div style="position: relative">
+<select id="ds-sel" style="width: 100%; height: 48px; appearance: none; box-sizing: border-box; padding: 0 44px 0 14px; border-radius: 8px; border: 1px solid #3D3630; background: #26211C; color: #FDF3E7; font: 400 16px 'IBM Plex Sans', sans-serif"><option>Lagos</option><option>Ogun</option><option>FCT Abuja</option></select>
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#BDB4A8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: 14px; top: 14px; pointer-events: none"><path d="{{i.chevD}}"></path></svg>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 14px; font-weight: 500">Filter chips</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button style="height: 44px; padding: 0 14px; border-radius: 8px; border: 1px solid #3D3630; background: #1D1915; color: #FDF3E7; font: 500 14px 'IBM Plex Sans', sans-serif">Size M</button>
+<button aria-pressed="true" style="height: 44px; padding: 0 14px; display: flex; align-items: center; gap: 6px; border-radius: 8px; border: 1px solid #FF5A1F; background: rgba(255,90,31,0.14); color: #FDF3E7; font: 500 14px 'IBM Plex Sans', sans-serif"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#FF7A45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.check}}"></path></svg>Like new</button>
+<button style="height: 44px; padding: 0 14px; display: flex; align-items: center; gap: 8px; border-radius: 8px; border: 1px solid #3D3630; background: #1D1915; color: #FDF3E7; font: 500 14px 'IBM Plex Sans', sans-serif"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.sliders}}"></path></svg>Filters<span style="min-width: 20px; height: 20px; border-radius: 4px; background: #FF5A1F; color: #15110E; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center">3</span></button>
+<button disabled="" style="height: 44px; padding: 0 14px; border-radius: 8px; border: 1px dashed #302A24; background: transparent; color: #6E675F; font: 500 14px 'IBM Plex Sans', sans-serif">Kids (0)</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #9C9387">07 Listings and trust</span>
+<h2 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 36px; letter-spacing: -0.02em">Listing card, labels, badges</h2>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #BDB4A8; max-width: 760px">The photo carries the card. Price leads in orange, then title, then size and condition on one line. Badges only ever name what Oya checked.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; align-items: start">
+<sc-for list="{{cards}}" as="item" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="position: relative; aspect-ratio: 4 / 5; border-radius: 10px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: {{item.bg}}">
+<svg viewBox="0 0 100 100" style="width: 60%; height: 60%" aria-hidden="true"><path d="{{item.shape}}" fill="{{item.ink}}"></path></svg>
+<sc-if value="{{item.reserved}}" hint-placeholder-val="{{false}}"><span style="position: absolute; left: 8px; top: 8px; padding: 4px 8px; border-radius: 4px; background: rgba(21,17,14,0.88); color: #FDF3E7; font-size: 12px; font-weight: 500">Reserved</span></sc-if>
+<button aria-label="{{item.favLabel}}" style="position: absolute; right: 4px; bottom: 4px; height: 44px; padding: 6px; border: 0; background: transparent; display: flex; align-items: center">
+<span style="height: 32px; padding: 0 10px; border-radius: 6px; background: rgba(21,17,14,0.82); display: flex; align-items: center; gap: 6px; color: #FDF3E7; font: 500 13px 'IBM Plex Sans', sans-serif"><svg viewBox="0 0 24 24" width="16" height="16" fill="{{item.heartFill}}" stroke="{{item.heartStroke}}" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.heart}}"></path></svg>{{item.favs}}</span>
+</button>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px">
+<span style="font-size: 17px; font-weight: 600; color: #FF7A45">{{item.price}}</span>
+<span style="font-size: 12px; color: #BDB4A8; border: 1px solid #3D3630; border-radius: 4px; padding: 1px 6px">{{item.seller}}</span>
+</div>
+<span style="font-size: 14px; line-height: 20px; color: #FDF3E7; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{item.title}}</span>
+<span style="font-size: 13px; color: #9C9387">{{item.size}} · {{item.cond}}</span>
+</div>
+<span style="font-size: 12px; color: #9C9387">{{item.state}}</span>
+</div>
+</sc-for>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="aspect-ratio: 4 / 5; border-radius: 10px; background: #26211C"></div>
+<div style="height: 16px; width: 40%; border-radius: 4px; background: #302A24"></div>
+<div style="height: 14px; width: 85%; border-radius: 4px; background: #26211C"></div>
+<div style="height: 12px; width: 55%; border-radius: 4px; background: #26211C"></div>
+<span style="font-size: 12px; color: #9C9387">Skeleton loader (static, a slow 1.2s shimmer at most)</span>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 16px; background: #1D1915; border-radius: 12px; padding: 28px">
+<span style="font-size: 14px; font-weight: 600">Condition label</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-size: 13px; font-weight: 500; padding: 4px 8px; border-radius: 4px; background: #FDF3E7; color: #15110E">New with tags</span>
+<span style="font-size: 13px; font-weight: 500; padding: 4px 8px; border-radius: 4px; background: #302A24; color: #FDF3E7; box-shadow: inset 0 0 0 1px #FDF3E7">New without tags</span>
+<span style="font-size: 13px; font-weight: 500; padding: 4px 8px; border-radius: 4px; background: #302A24; color: #FDF3E7">Like new</span>
+<span style="font-size: 13px; font-weight: 500; padding: 4px 8px; border-radius: 4px; background: #26211C; color: #BDB4A8">Good</span>
+<span style="font-size: 13px; font-weight: 500; padding: 4px 8px; border-radius: 4px; background: transparent; color: #BDB4A8; box-shadow: inset 0 0 0 1px #4D453E">Fair</span>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">Steps down in fill from light to outline, so the scale reads without colour. Seller chooses; Oya does not inspect.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px; background: #1D1915; border-radius: 12px; padding: 28px">
+<span style="font-size: 14px; font-weight: 600">Verification badge</span>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{badges}}" as="b" hint-placeholder-count="4">
+<span style="display: inline-flex; align-self: flex-start; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; padding: 5px 10px 5px 8px; border-radius: 6px; background: #26211C; color: #FDF3E7"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#7CC49A" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{b.icon}}"></path></svg>{{b.label}}</span>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">Never "Trusted seller", "Verified items" or "Inspected".</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px; background: #1D1915; border-radius: 12px; padding: 28px">
+<span style="font-size: 14px; font-weight: 600">Seller type tag</span>
+<div style="display: flex; gap: 8px">
+<span style="font-size: 12px; color: #BDB4A8; border: 1px solid #3D3630; border-radius: 4px; padding: 2px 8px">Personal</span>
+<span style="font-size: 12px; color: #BDB4A8; border: 1px solid #3D3630; border-radius: 4px; padding: 2px 8px">Business</span>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">Quiet on cards. On the seller card and storefront, Business pairs with "Registered business" only when CAC registration was checked.</p>
+<span style="font-size: 14px; font-weight: 600; margin-top: 8px">Navigation</span>
+<p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">Tabs: Home, Explore, Sell (centre), Favourites, Profile. Inbox lives in the header. A sixth slot for Reels is reserved between Explore and Sell; the bar is built on a 5 or 6 column grid so it can open without a redesign.</p>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #9C9387">08 Money and orders</span>
+<h2 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 36px; letter-spacing: -0.02em">Price, status, wallet</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 14px; background: #1D1915; border-radius: 12px; padding: 24px">
+<span style="font-size: 14px; font-weight: 600">Price breakdown</span>
+<div style="display: flex; justify-content: space-between; font-size: 15px"><span style="color: #BDB4A8">Item</span><span>₦24,000</span></div>
+<div style="display: flex; justify-content: space-between; font-size: 15px"><span style="color: #BDB4A8">Delivery, Yaba to Lekki Phase 1</span><span>₦3,200</span></div>
+<div style="display: flex; justify-content: space-between; font-size: 15px"><span style="color: #BDB4A8">Service fee</span><span>₦960</span></div>
+<div style="height: 1px; background: #3D3630"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-size: 16px; font-weight: 600">Total</span><span style="font-size: 22px; font-weight: 600; color: #FF7A45">₦28,160</span></div>
+<p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">The service fee pays for holding your money until delivery, rider tracking and support if something goes wrong.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 16px; background: #1D1915; border-radius: 12px; padding: 24px">
+<span style="font-size: 14px; font-weight: 600">Order status timeline</span>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="5">
+<div style="display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 12px">
+<div style="display: flex; flex-direction: column; align-items: center">
+<div style="width: 20px; height: 20px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; {{s.dot}}"><sc-if value="{{s.done}}" hint-placeholder-val="{{true}}"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="#15110E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.check}}"></path></svg></sc-if></div>
+<sc-if value="{{s.line}}" hint-placeholder-val="{{true}}"><div style="width: 2px; flex: 1; min-height: 20px; {{s.lineStyle}}"></div></sc-if>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding-bottom: 14px">
+<span style="font-size: 15px; font-weight: 500; {{s.labelStyle}}">{{s.label}}</span>
+<span style="font-size: 12px; color: #9C9387">{{s.meta}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; padding: 4px 10px; border-radius: 6px; background: #26211C; color: #BDB4A8"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.x}}"></path></svg>Cancelled</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; padding: 4px 10px; border-radius: 6px; background: rgba(229,185,95,0.14); color: #E5B95F"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.alert}}"></path></svg>Disputed</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; padding: 4px 10px; border-radius: 6px; background: rgba(124,196,154,0.14); color: #7CC49A"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.back}}"></path></svg>Refunded</span>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">Done: green check. Current: orange ring. Exceptions replace the remaining steps with one status chip and a reason line.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 16px; background: #26211C; border-radius: 12px; padding: 24px">
+<span style="font-size: 14px; font-weight: 600">Wallet balance card</span>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="display: flex; align-items: center; gap: 6px; font-size: 13px; color: #BDB4A8"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.clock}}"></path></svg>Pending</span>
+<span style="font-size: 24px; font-weight: 600">₦34,500</span>
+<span style="font-size: 12px; line-height: 16px; color: #9C9387">Released when buyers confirm</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="display: flex; align-items: center; gap: 6px; font-size: 13px; color: #BDB4A8"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#7CC49A" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.check}}"></path></svg>Available</span>
+<span style="font-size: 24px; font-weight: 600; color: #FF7A45">₦18,200</span>
+<span style="font-size: 12px; line-height: 16px; color: #9C9387">Ready to withdraw</span>
+</div>
+</div>
+<button style="height: 48px; border: 0; border-radius: 6px; background: #FF5A1F; color: #15110E; font: 600 16px 'IBM Plex Sans', sans-serif">Withdraw ₦18,200</button>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; background: #302A24; border-radius: 10px; padding: 14px 16px; box-shadow: 0 12px 32px rgba(0,0,0,0.5)">
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#7CC49A" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.check}}"></path></svg>
+<span style="flex: 1; font-size: 14px">Saved to Favourites</span>
+<button style="height: 44px; padding: 0 8px; border: 0; background: transparent; color: #FF7A45; font: 600 14px 'IBM Plex Sans', sans-serif">Undo</button>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; background: #302A24; border-radius: 10px; padding: 14px 16px; box-shadow: 0 12px 32px rgba(0,0,0,0.5)">
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F08273" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.alert}}"></path></svg>
+<span style="flex: 1; font-size: 14px">Payment didn't go through. You weren't charged.</span>
+<button style="height: 44px; padding: 0 8px; border: 0; background: transparent; color: #FF7A45; font: 600 14px 'IBM Plex Sans', sans-serif">Retry</button>
+</div>
+<span style="font-size: 12px; color: #9C9387">Toasts: bottom of screen above the tab bar, 4 seconds, slide up 160ms.</span>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #9C9387">09 Conversation and overlays</span>
+<h2 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 36px; letter-spacing: -0.02em">Chat, sheet, empty state</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 12px; background: #15110E; border: 1px solid #302A24; border-radius: 12px; padding: 20px">
+<span style="font-size: 14px; font-weight: 600">Item thread</span>
+<div style="align-self: flex-start; max-width: 80%; background: #26211C; border-radius: 12px 12px 12px 4px; padding: 10px 12px; font-size: 15px; line-height: 22px">Good evening. Is the size 12 true to size?</div>
+<div style="align-self: flex-end; max-width: 80%; background: #3A2418; border-radius: 12px 12px 4px 12px; padding: 10px 12px; font-size: 15px; line-height: 22px">Yes, it fits a UK 12. Bust is 92cm.</div>
+<span style="align-self: flex-end; font-size: 12px; color: #9C9387">Read 7:42 pm</span>
+<p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">People: rounded bubbles. Yours sit right on a warm dark tint; theirs on surface 2.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; background: #15110E; border: 1px solid #302A24; border-radius: 12px; padding: 20px">
+<span style="font-size: 14px; font-weight: 600">Oya Support thread</span>
+<div style="display: flex; flex-direction: column; gap: 8px; background: #FDF3E7; color: #15110E; border-radius: 8px; padding: 14px">
+<span style="display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600"><span style="width: 22px; height: 22px; border-radius: 4px; background: #FF5A1F; display: flex; align-items: center; justify-content: center; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-size: 13px; font-weight: 700">O</span>Oya Support · Official</span>
+<span style="font-size: 15px; line-height: 22px">We've received your report for order OYA-48213. Your payment stays held while we review the photos. We'll reply within 24 hours.</span>
+</div>
+<div style="align-self: flex-end; max-width: 80%; background: #3A2418; border-radius: 12px 12px 4px 12px; padding: 10px 12px; font-size: 15px; line-height: 22px">Thank you. I've added two photos.</div>
+<p style="margin: 0; font-size: 13px; line-height: 20px; color: #9C9387">Support: full-width light card, square corners, Oya mark and "Official". Support never asks for your PIN or OTP.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; background: #302A24; border-radius: 16px 16px 0 0; padding: 8px 20px 20px; box-shadow: 0 -12px 32px rgba(0,0,0,0.5)">
+<div style="align-self: center; width: 36px; height: 4px; border-radius: 2px; background: #5A544D; margin-bottom: 12px"></div>
+<span style="font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-size: 20px; font-weight: 600; padding-bottom: 8px">Sort by</span>
+<sc-for list="{{sorts}}" as="o" hint-placeholder-count="4">
+<label style="display: flex; align-items: center; justify-content: space-between; min-height: 48px; font-size: 16px; border-bottom: 1px solid #3D3630">{{o.label}}<input type="radio" name="ds-sort" checked="{{o.on}}" style="width: 20px; height: 20px; accent-color: #FF5A1F"></label>
+</sc-for>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; background: #1D1915; border-radius: 12px; padding: 32px 24px">
+<svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#9C9387" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.heart}}"></path></svg>
+<span style="font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-size: 20px; font-weight: 600">No favourites yet</span>
+<span style="font-size: 14px; line-height: 20px; color: #BDB4A8; max-width: 260px">Tap the heart on any item to keep it here. You'll see when the price drops.</span>
+<a href="Home.dc.html" style="height: 44px; display: flex; align-items: center; padding: 0 16px; border-radius: 6px; border: 1px solid #4D453E; color: #FDF3E7; text-decoration: none; font-size: 15px; font-weight: 600">Browse New today</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer style="display: flex; justify-content: space-between; border-top: 1px solid #3D3630; padding-top: 24px; font-size: 13px; color: #9C9387">
+<span>Motion: 120 to 200ms ease-out for sheets, toasts and taps. No parallax, no scroll-driven effects.</span>
+<span>Icons: one line set, 1.75 stroke, 20 and 24px.</span>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6100}}'>
+class Component extends DCLogic {
+renderVals() {
+const i = {
+heart: 'M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z',
+check: 'M20 6 9 17l-5-5', x: 'M18 6 6 18M6 6l12 12', chevD: 'm6 9 6 6 6-6',
+sliders: 'M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6',
+alert: 'm21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3M12 9v4M12 17h.01',
+clock: 'M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20M12 6v6l4 2', back: 'M19 12H5M12 19l-7-7 7-7'
+};
+const S = {
+shirt: 'M30 20 L42 13 Q50 22 58 13 L70 20 L86 34 L76 45 L68 40 L68 88 L32 88 L32 40 L24 45 L14 34 Z',
+dress: 'M41 10 L59 10 L57 27 L65 40 L80 90 L20 90 L35 40 L43 27 Z',
+bag: 'M37 40 Q37 15 50 15 Q63 15 63 40 L59 40 Q59 20 50 20 Q41 20 41 40 Z M24 40 L76 40 L81 88 L19 88 Z',
+shoe: 'M10 64 Q12 50 24 47 L38 44 Q47 55 60 53 L74 57 Q89 61 91 71 L91 77 L10 77 Z'
+};
+const card = (o) => Object.assign({ heartFill: 'none', heartStroke: '#FDF3E7', reserved: false }, o, { favLabel: 'Save ' + o.title + ', ' + o.favs + ' saves' });
+return {
+i,
+groups: [
+{ name: 'Surfaces', items: [
+{ token: 'ink (bg/0)', hex: '#15110E', use: 'page, dark backgrounds' }, { token: 'surface/1', hex: '#1D1915', use: 'cards' },
+{ token: 'surface/2', hex: '#26211C', use: 'inputs, raised' }, { token: 'surface/3', hex: '#302A24', use: 'sheets, toasts' },
+{ token: 'line', hex: '#3D3630', use: 'dividers, borders' },
+{ token: 'cream', hex: '#FDF3E7', use: 'light cards, support thread' } ] },
+{ name: 'Text', items: [
+{ token: 'text/primary (cream)', hex: '#FDF3E7', use: '17:1 on ink' }, { token: 'text/on-cream-2', hex: '#5C5249', use: '7:1 on cream' }, { token: 'text/secondary', hex: '#BDB4A8', use: '9.3:1 on bg' },
+{ token: 'text/tertiary', hex: '#9C9387', use: '5.1:1 on surface/2' }, { token: 'text/disabled', hex: '#6E675F', use: 'disabled only' },
+{ token: 'text/on-accent', hex: '#15110E', use: 'on orange' } ] },
+{ name: 'Accent', items: [
+{ token: 'accent (Oya orange)', hex: '#FF5A1F', use: 'actions, active tab' }, { token: 'accent/pressed', hex: '#E5500F', use: 'pressed' },
+{ token: 'accent/text', hex: '#FF7A45', use: 'prices, links' }, { token: 'accent/tint', hex: '#3A2418', use: 'selected, own bubble' },
+{ token: 'accent/on-cream (Deep orange)', hex: '#D93F0B', use: 'on cream, 18px+ bold or 24px+ (4.1:1)' } ] },
+{ name: 'Status', items: [
+{ token: 'success', hex: '#7CC49A', use: 'done, verified' }, { token: 'warning', hex: '#E5B95F', use: 'disputed, paused' },
+{ token: 'error', hex: '#F08273', use: 'errors, report' }, { token: 'info/neutral', hex: '#BDB4A8', use: 'cancelled' } ] }
+],
+type: [
+{ name: 'Display', spec: 'Jost 600 · 40/44', sample: 'Pre-loved, priced in naira', style: "font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 40px; line-height: 44px; letter-spacing: -0.02em" },
+{ name: 'Heading 1', spec: 'Jost 600 · 28/32', sample: 'Adaeze Closet', style: "font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 28px; line-height: 32px; letter-spacing: -0.01em" },
+{ name: 'Heading 2', spec: 'Jost 600 · 22/28', sample: 'New today in Yaba', style: "font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 22px; line-height: 28px" },
+{ name: 'Heading 3', spec: 'Plex 600 · 18/24', sample: 'Known faults', style: 'font-weight: 600; font-size: 18px; line-height: 24px' },
+{ name: 'Body', spec: 'Plex 400 · 16/24', sample: 'Worn twice. Small mark on the left cuff, shown in photo 4.', style: 'font-size: 16px; line-height: 24px' },
+{ name: 'Body small', spec: 'Plex 400 · 14/20', sample: 'Lekki Phase 1, Lagos', style: 'font-size: 14px; line-height: 20px; color: #BDB4A8' },
+{ name: 'Caption', spec: 'Plex 500 · 12/16', sample: 'Usually replies within 1 hour', style: 'font-size: 12px; line-height: 16px; font-weight: 500; color: #9C9387' },
+{ name: 'Price', spec: 'Plex 600 · tnum', sample: '₦8,500   ₦24,000   ₦65,000', style: 'font-size: 22px; line-height: 28px; font-weight: 600; color: #FF7A45; font-variant-numeric: tabular-nums' }
+],
+space: [ { token: 's-1', px: 4 }, { token: 's-2', px: 8 }, { token: 's-3', px: 12 }, { token: 's-4', px: 16 }, { token: 's-5', px: 24 }, { token: 's-6', px: 32 }, { token: 's-7', px: 48 }, { token: 's-8', px: 64 } ],
+cards: [
+card({ price: '₦8,500', title: 'Zara linen shirt, sand', size: 'M', cond: 'Like new', seller: 'Personal', favs: 12, bg: '#D9D3C9', ink: '#8C7B66', shape: S.shirt, state: 'Default' }),
+card({ price: '₦65,000', title: 'Nike Air Max 90, black', size: 'UK 9', cond: 'Good', seller: 'Business', favs: 31, bg: '#C8CCC5', ink: '#2F2F31', shape: S.shoe, state: 'Saved by you', heartFill: '#FF5A1F', heartStroke: '#FF5A1F' }),
+card({ price: '₦24,000', title: 'Ankara wrap dress, Orí Studio', size: 'UK 12', cond: 'New with tags', seller: 'Business', favs: 18, bg: '#E2DBD0', ink: '#B4532A', shape: S.dress, state: 'Reserved (order in progress)', reserved: true }),
+card({ price: '₦38,000', title: 'Leather tote, Kemi Leather Co.', size: 'One size', cond: 'New without tags', seller: 'Business', favs: 24, bg: '#CFC6BA', ink: '#5E3F2A', shape: S.bag, state: 'Long title truncates to one line' })
+],
+badges: [
+{ label: 'Email verified', icon: 'M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 7l-10 6L2 7' },
+{ label: 'Phone verified', icon: 'M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM11 18h2' },
+{ label: 'ID verified', icon: 'M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM8 10a2 2 0 1 0 0 4a2 2 0 1 0 0-4M14 10h4M14 14h4' },
+{ label: 'Registered business', icon: 'M5 2h14a1 1 0 0 1 1 1v19H4V3a1 1 0 0 1 1-1zM9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01' }
+],
+steps: [
+{ label: 'Paid', meta: 'Held by Oya · Mon 24 Nov, 10:12', done: true, line: true, dot: 'background: #7CC49A', lineStyle: 'background: #7CC49A', labelStyle: 'color: #FDF3E7' },
+{ label: 'Awaiting dispatch', meta: 'Seller packed · 13:40', done: true, line: true, dot: 'background: #7CC49A', lineStyle: 'background: #7CC49A', labelStyle: 'color: #FDF3E7' },
+{ label: 'Shipped', meta: 'Rider Kelechi picked up · 15:05', done: false, line: true, dot: 'border: 3px solid #FF5A1F; background: #15110E', lineStyle: 'background: #3D3630', labelStyle: 'color: #FF7A45' },
+{ label: 'Delivered', meta: 'Delivery code needed', done: false, line: true, dot: 'border: 2px solid #4D453E', lineStyle: 'background: #3D3630', labelStyle: 'color: #BDB4A8' },
+{ label: 'Completed', meta: 'Money released to seller', done: false, line: false, dot: 'border: 2px solid #4D453E', lineStyle: '', labelStyle: 'color: #BDB4A8' }
+],
+sorts: [ { label: 'Newest', on: true }, { label: 'Price low to high', on: false }, { label: 'Price high to low', on: false }, { label: 'Nearest', on: false } ]
+};
+}
+}
+</script>
+</body>
+</html>

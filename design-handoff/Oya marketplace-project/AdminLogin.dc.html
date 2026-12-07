@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oya, Admin, staff login with two-step verification</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#15110E}
+a{color:#FF7A45}a:hover{color:#FF9466}
+.d-only{display:none !important}
+@media (min-width: 900px){.d-only{display:flex !important}.m-only{display:none !important}}
+@keyframes oya-spin{to{transform:rotate(360deg)}}
+.oya-spin{animation:oya-spin 1.4s linear infinite}
+@media (prefers-reduced-motion: reduce){.oya-spin{animation-duration:4s}}
+</style>
+</helmet>
+<div style="position: relative;  min-height: 900px; box-sizing: border-box; background: #15110E; color: #FDF3E7; font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; font-variant-numeric: tabular-nums; display: flex; flex-direction: column">
+
+<div style="flex: 1; display: flex; flex-wrap: wrap; min-height: 900px">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; padding: 48px; background: #15110E">
+<div style="display: flex; align-items: center; gap: 12px"><svg viewBox="0 0 300 150" width="80" height="40" role="img" aria-label="Oya" style="flex-shrink: 0; display: block"><g transform="rotate(-7 150 75)"><path d="M50 25 H270 Q285 25 285 40 V110 Q285 125 270 125 H50 L14 75 Z" fill="#FF5A1F"></path><circle cx="92" cy="80" r="27" fill="#15110E"></circle><circle cx="92" cy="80" r="11" fill="#FDF3E7"></circle><path d="M132 60 L150 87 M172 60 L142 118" fill="none" stroke="#15110E" stroke-width="15" stroke-linecap="round"></path><circle cx="205" cy="83" r="17" fill="none" stroke="#15110E" stroke-width="14"></circle><path d="M226 60 V104" fill="none" stroke="#15110E" stroke-width="14" stroke-linecap="round"></path><path d="M10 34 Q58 36 95 84" fill="none" stroke="#FDF3E7" stroke-width="5" stroke-linecap="round"></path></g></svg><span style="font-size: 18px; font-weight: 600">Oya Admin</span></div>
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 420px"><span style="font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 36px; line-height: 1.1">Staff sign in</span><span style="font-size: 16px; line-height: 24px; color: #BDB4A8">For Oya staff only. Every action in the admin panel is recorded in the audit log with your name.</span></div>
+<span style="font-size: 13px; color: #9C9387">Lost your authenticator? Ask a Super admin to reset it. Support can't.</span>
+</div>
+<div style="flex: 1 1 520px; display: flex; align-items: center; justify-content: center; padding: 48px; background: #F5F0E9; color: #15110E">
+<form style="width: 100%; max-width: 400px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 6px"><span style="flex: 1; height: 4px; border-radius: 2px; background: #FF5A1F"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: #FF5A1F"></span></div>
+<span style="font-size: 13px; color: #6E6359">Step 2 of 2 · ife@oya.com</span>
+<h1 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 28px">Enter your 6-digit code</h1>
+<p style="margin: 0; font-size: 15px; line-height: 22px; color: #4F463E">Open your authenticator app. Two-step verification is required for every staff account and can't be switched off.</p>
+<div style="display: flex; gap: 8px"><input aria-label="Digit 1" value="4" maxlength="1" inputmode="numeric" style="width: 48px; height: 52px; text-align: center; border-radius: 6px; border: 1px solid #CFC4B7; background: #FFFFFF; color: #15110E; font: 600 20px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif"><input aria-label="Digit 2" value="8" maxlength="1" inputmode="numeric" style="width: 48px; height: 52px; text-align: center; border-radius: 6px; border: 1px solid #CFC4B7; background: #FFFFFF; color: #15110E; font: 600 20px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif"><input aria-label="Digit 3" value="1" maxlength="1" inputmode="numeric" style="width: 48px; height: 52px; text-align: center; border-radius: 6px; border: 1px solid #CFC4B7; background: #FFFFFF; color: #15110E; font: 600 20px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif"><input aria-label="Digit 4" value="2" maxlength="1" inputmode="numeric" style="width: 48px; height: 52px; text-align: center; border-radius: 6px; border: 1px solid #CFC4B7; background: #FFFFFF; color: #15110E; font: 600 20px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif"><input aria-label="Digit 5" value=" " maxlength="1" inputmode="numeric" style="width: 48px; height: 52px; text-align: center; border-radius: 6px; border: 1px solid #CFC4B7; background: #FFFFFF; color: #15110E; font: 600 20px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif"><input aria-label="Digit 6" value=" " maxlength="1" inputmode="numeric" style="width: 48px; height: 52px; text-align: center; border-radius: 6px; border: 1px solid #CFC4B7; background: #FFFFFF; color: #15110E; font: 600 20px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif"></div>
+<button style="height: 36px; padding: 0 14px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border-radius: 6px; background: #FF5A1F; color: #15110E; border: 0; font: 600 14px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; white-space: nowrap; text-decoration: none; box-sizing: border-box; height: 44px; width: 100%">Verify and sign in</button>
+<a href="#" style="font-size: 14px; color: #15110E; font-weight: 600">Use a backup code</a>
+</form></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

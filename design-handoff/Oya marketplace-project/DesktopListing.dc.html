@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oya listing detail, desktop</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#15110E}
+a{color:#FF7A45}a:hover{color:#FF9466}
+</style>
+</helmet>
+<div style="min-height: 2000px; background: #15110E; color: #FDF3E7; font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; font-variant-numeric: tabular-nums; display: flex; flex-direction: column">
+
+<header style="border-bottom: 1px solid #302A24">
+<div style="max-width: 1280px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<a href="DesktopHome.dc.html" aria-label="Oya home" style="display: flex; align-items: center; min-height: 44px"><svg viewBox="0 0 400 150" width="107" height="40" role="img" aria-label="Oya" style="flex-shrink: 0; display: block"><g transform="rotate(-7 200 75)"><path d="M50 25 H370 Q385 25 385 40 V110 Q385 125 370 125 H50 L14 75 Z" fill="#FF5A1F"></path><circle cx="92" cy="80" r="27" fill="#15110E"></circle><circle cx="92" cy="80" r="11" fill="#FDF3E7"></circle><path d="M132 60 L150 87 M172 60 L142 118" fill="none" stroke="#15110E" stroke-width="15" stroke-linecap="round"></path><circle cx="205" cy="83" r="17" fill="none" stroke="#15110E" stroke-width="14"></circle><path d="M226 60 V104" fill="none" stroke="#15110E" stroke-width="14" stroke-linecap="round"></path><circle cx="250" cy="100" r="7" fill="#FDF3E7"></circle><path d="M285 84 A11 11 0 1 0 285 97" fill="none" stroke="#15110E" stroke-width="8" stroke-linecap="round"></path><circle cx="305" cy="90" r="11" fill="none" stroke="#15110E" stroke-width="8"></circle><path d="M326 102 V86 M326 91 Q326 80 335 80 Q344 80 344 90 V102 M344 90 Q344 80 353 80 Q362 80 362 90 V102" fill="none" stroke="#15110E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M10 34 Q58 36 95 84" fill="none" stroke="#FDF3E7" stroke-width="5" stroke-linecap="round"></path></g></svg></a>
+<label style="flex: 1 1 360px; height: 48px; display: flex; align-items: center; gap: 10px; padding: 0 14px; border-radius: 8px; background: #26211C; border: 1px solid #3D3630"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#BDB4A8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.search}}"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden">Search Oya</span><input placeholder="Search Zara, Ankara, sneakers" style="flex: 1; min-width: 0; border: 0; background: transparent; color: #FDF3E7; font: 400 16px 'IBM Plex Sans', sans-serif; outline: none"></label>
+<nav aria-label="Account" style="display: flex; align-items: center; gap: 4px">
+<a href="#inbox" aria-label="Inbox" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #FDF3E7"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.chat}}"></path></svg></a>
+<a href="#favourites" aria-label="Favourites" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #FDF3E7"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.heart}}"></path></svg></a>
+<a href="#sell" style="height: 44px; margin-left: 8px; display: flex; align-items: center; gap: 6px; padding: 0 16px; border-radius: 6px; background: #FF5A1F; color: #15110E; text-decoration: none; font-size: 15px; font-weight: 600"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.plus}}"></path></svg>Sell an item</a>
+</nav>
+</div>
+</header>
+
+<main style="width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px 64px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
+<nav aria-label="Breadcrumb" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding-top: 12px; font-size: 14px; color: #9C9387">
+<a href="DesktopHome.dc.html" style="height: 44px; display: flex; align-items: center; color: #BDB4A8; text-decoration: none">Home</a><span aria-hidden="true">/</span>
+<a href="#women" style="height: 44px; display: flex; align-items: center; color: #BDB4A8; text-decoration: none">Women</a><span aria-hidden="true">/</span>
+<a href="#jackets" style="height: 44px; display: flex; align-items: center; color: #BDB4A8; text-decoration: none">Jackets and blazers</a>
+</nav>
+
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; margin-top: -28px">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 10px; flex: 0 0 80px">
+<sc-for list="{{thumbs}}" as="t" hint-placeholder-count="6">
+<button aria-label="{{t.label}}" style="position: relative; width: 80px; height: 96px; padding: 0; border-radius: 8px; background: {{t.bg}}; border: {{t.border}}; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 100 100" width="56" height="56" aria-hidden="true"><path d="{{t.shape}}" fill="{{t.ink}}"></path></svg><sc-if value="{{t.fault}}" hint-placeholder-val="{{false}}"><span style="position: absolute; left: 4px; bottom: 4px; padding: 0 5px; border-radius: 3px; background: #15110E; color: #E5B95F; font-size: 11px; font-weight: 600">Fault</span></sc-if></button>
+</sc-for>
+</div>
+<div style="flex: 1; min-width: 0; position: relative; aspect-ratio: 4 / 5; max-height: 760px; border-radius: 12px; background: #D9D3C9; display: flex; align-items: center; justify-content: center">
+<svg viewBox="0 0 100 100" style="width: 64%; height: 64%" aria-hidden="true"><path d="{{s.blazer}}" fill="#A08E74"></path><path d="M44 16 L50 50 L56 16" fill="none" stroke="#7E6E58" stroke-width="1.5"></path><circle cx="46" cy="58" r="1.4" fill="#5A4E3E"></circle><circle cx="54" cy="58" r="1.4" fill="#5A4E3E"></circle><circle cx="46" cy="68" r="1.4" fill="#5A4E3E"></circle><circle cx="54" cy="68" r="1.4" fill="#5A4E3E"></circle></svg>
+<span style="position: absolute; left: 16px; bottom: 16px; padding: 4px 8px; border-radius: 4px; background: rgba(21,17,14,0.82); font-size: 13px; font-weight: 500">Cover · 1 of 6</span>
+</div>
+</div>
+
+<section aria-labelledby="dfaults" style="padding: 20px; border-radius: 12px; background: #1D1915; border: 1px solid #3D3630; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; gap: 8px">
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#E5B95F" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.alert}}"></path></svg>
+<h2 id="dfaults" style="margin: 0; font-size: 18px; font-weight: 600">Known faults</h2>
+<span style="margin-left: auto; font-size: 13px; color: #9C9387">Shared by the seller</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px">
+<sc-for list="{{faults}}" as="f" hint-placeholder-count="2">
+<div style="display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; align-items: center">
+<button aria-label="{{f.photoLabel}}" style="width: 96px; height: 96px; padding: 0; border: 0; border-radius: 8px; overflow: hidden; background: #B5A58C"><svg viewBox="0 0 100 100" width="96" height="96" aria-hidden="true"><path d="{{f.mark}}" fill="none" stroke="#5A4E3E" stroke-width="3" stroke-linecap="round"></path><circle cx="50" cy="50" r="22" fill="none" stroke="#E5B95F" stroke-width="3"></circle></svg></button>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 15px; line-height: 22px">{{f.text}}</span>
+<span style="font-size: 13px; color: #9C9387">{{f.where}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 18px; font-weight: 600">Description</h2>
+<p style="margin: 0; font-size: 16px; line-height: 26px; color: #E4DED5; max-width: 68ch">Bought at Zara Ikeja City Mall last year and worn to three events. Fully lined, two front pockets, one inside pocket. Fits true to size; I'm a UK 12 and it sits well over a shirt. Dry cleaned before listing.</p>
+</section>
+
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 0 32px; border-top: 1px solid #302A24">
+<sc-for list="{{facts}}" as="r" hint-placeholder-count="6">
+<div style="display: flex; justify-content: space-between; gap: 16px; min-height: 52px; align-items: center; border-bottom: 1px solid #302A24">
+<span style="font-size: 14px; color: #BDB4A8">{{r.k}}</span>
+<span style="font-size: 14px; text-align: right">{{r.v}}</span>
+</div>
+</sc-for>
+</section>
+</div>
+
+<aside style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="display: inline-flex; align-items: center; align-self: flex-start; height: 44px; padding: 0 12px 0 22px; border-radius: 0 6px 6px 0; background: radial-gradient(circle at 13px 50%, #15110E 3px, transparent 3.5px), #FF5A1F; color: #15110E; font-size: 28px; font-weight: 600; clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%)">₦18,500</span>
+<h1 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 30px; line-height: 36px; letter-spacing: -0.015em">Zara double-breasted linen blazer, sand</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<span style="display: inline-flex; align-items: center; align-self: flex-start; height: 26px; padding: 0 9px 0 19px; border-radius: 0 4px 4px 0; background: radial-gradient(circle at 11px 50%, #15110E 2.5px, transparent 3px), #302A24; color: #FDF3E7; font-size: 13px; font-weight: 500; clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%)">Good</span>
+<span style="font-size: 15px; color: #BDB4A8">Size M (UK 12) · Zara · Yaba, Lagos</span>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px">
+<a href="#buy" style="height: 52px; display: flex; align-items: center; justify-content: center; border-radius: 6px; background: #FF5A1F; color: #15110E; text-decoration: none; font-size: 16px; font-weight: 600">Buy now</a>
+<a href="#message" style="height: 52px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; border: 1px solid #4D453E; background: #26211C; color: #FDF3E7; text-decoration: none; font-size: 16px; font-weight: 600"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.chat}}"></path></svg>Message seller</a>
+</div>
+<button style="height: 44px; display: flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 6px; background: transparent; color: #FDF3E7; font: 500 15px 'IBM Plex Sans', sans-serif"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.heart}}"></path></svg>Save to Favourites · 14 saves</button>
+
+<div style="display: flex; gap: 12px; align-items: flex-start; padding: 16px; border-radius: 12px; background: #1D1915">
+<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#FDF3E7" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="{{i.truck}}"></path></svg>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 15px; font-weight: 600">Small parcel · about ₦2,400 to Lekki Phase 1</span>
+<span style="font-size: 14px; line-height: 20px; color: #BDB4A8">Oya rider from Yaba, 1 to 2 days. Exact quote at checkout.</span>
+<a href="#area" style="align-self: flex-start; height: 32px; display: flex; align-items: center; font-size: 14px; font-weight: 600; text-decoration: none">Change delivery area</a>
+</div>
+</div>
+
+<div style="padding: 20px; border-radius: 12px; background: #1D1915; display: flex; flex-direction: column; gap: 14px">
+<a href="#seller" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #FDF3E7">
+<span style="width: 52px; height: 52px; border-radius: 50%; background: #FDF3E7; color: #15110E; display: flex; align-items: center; justify-content: center; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 700; font-size: 18px">AO</span>
+<span style="flex: 1; display: flex; flex-direction: column; gap: 2px">
+<span style="display: flex; align-items: center; gap: 8px"><span style="font-size: 17px; font-weight: 600">Adaeze O.</span><span style="font-size: 11px; font-weight: 500; color: #BDB4A8; border: 1px solid #3D3630; border-radius: 4px; padding: 1px 5px">Personal</span></span>
+<span style="display: flex; align-items: center; gap: 4px; font-size: 14px; color: #BDB4A8"><svg viewBox="0 0 24 24" width="14" height="14" fill="#FF7A45" stroke="none" aria-hidden="true"><path d="{{i.star}}"></path></svg>4.8 from 23 ratings · 41 sold</span>
+</span>
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#BDB4A8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.chevR}}"></path></svg>
+</a>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{badges}}" as="b" hint-placeholder-count="3">
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; padding: 4px 10px 4px 8px; border-radius: 6px; background: #26211C"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#7CC49A" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{b.icon}}"></path></svg>{{b.label}}</span>
+</sc-for>
+</div>
+<span style="display: flex; align-items: center; gap: 6px; font-size: 14px; color: #BDB4A8"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.clock}}"></path></svg>Usually replies within 1 hour</span>
+</div>
+
+<div style="display: flex; gap: 10px; align-items: flex-start; padding: 0 4px">
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#7CC49A" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><path d="{{i.shield}}"></path></svg>
+<p style="margin: 0; font-size: 14px; line-height: 21px; color: #BDB4A8"><strong style="color: #FDF3E7; font-weight: 600">Buyer Protection.</strong> Pay on Oya and we hold your money until you confirm the order or 48 hours pass after delivery. <a href="#policy">Read the policy</a></p>
+</div>
+</aside>
+</div>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end">
+<h2 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 26px">More from Adaeze</h2>
+<a href="#seller" style="height: 44px; display: flex; align-items: center; text-decoration: none; font-size: 15px; font-weight: 600">See all 12</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(168px, 100%), 1fr)); gap: 24px 16px">
+<sc-for list="{{more}}" as="item" hint-placeholder-count="6">
+<a href="DesktopListing.dc.html" style="display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #FDF3E7">
+<span style="aspect-ratio: 4 / 5; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: {{item.bg}}"><svg viewBox="0 0 100 100" style="width: 60%; height: 60%" aria-hidden="true"><path d="{{item.shape}}" fill="{{item.ink}}"></path></svg></span>
+<span style="font-size: 17px; font-weight: 600; color: #FF7A45">{{item.price}}</span>
+<span style="font-size: 14px; margin-top: -6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{item.title}}</span>
+<span style="font-size: 13px; margin-top: -8px; color: #9C9387">{{item.size}} · {{item.cond}}</span>
+</a>
+</sc-for>
+</div>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2000}}'>
+class Component extends DCLogic {
+renderVals() {
+const i = {
+search: 'M11 3a8 8 0 1 0 0 16a8 8 0 1 0 0-16M21 21l-4.3-4.3',
+heart: 'M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z',
+chat: 'M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.7A8.4 8.4 0 1 1 21 11.5z', plus: 'M12 5v14M5 12h14',
+alert: 'm21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3M12 9v4M12 17h.01',
+truck: 'M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14M17 16a2 2 0 1 0 0 4a2 2 0 1 0 0-4M7 16a2 2 0 1 0 0 4a2 2 0 1 0 0-4',
+star: 'M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z', chevR: 'm9 18 6-6-6-6',
+clock: 'M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20M12 6v6l4 2', shield: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4'
+};
+const s = {
+blazer: 'M30 16 L44 12 L50 50 L56 12 L70 16 L84 30 L80 90 L62 90 L60 92 L40 92 L38 90 L20 90 L16 30 Z',
+shirt: 'M30 20 L42 13 Q50 22 58 13 L70 20 L86 34 L76 45 L68 40 L68 88 L32 88 L32 40 L24 45 L14 34 Z',
+dress: 'M41 10 L59 10 L57 27 L65 40 L80 90 L20 90 L35 40 L43 27 Z',
+bag: 'M37 40 Q37 15 50 15 Q63 15 63 40 L59 40 Q59 20 50 20 Q41 20 41 40 Z M24 40 L76 40 L81 88 L19 88 Z',
+jeans: 'M31 10 L69 10 L73 90 L56 90 L50 42 L44 90 L27 90 Z',
+shoe: 'M10 64 Q12 50 24 47 L38 44 Q47 55 60 53 L74 57 Q89 61 91 71 L91 77 L10 77 Z'
+};
+const sel = '2px solid #FF5A1F', none = '1px solid #3D3630';
+return {
+i, s,
+thumbs: [
+{ label: 'Photo 1, cover', bg: '#D9D3C9', ink: '#A08E74', shape: s.blazer, border: sel, fault: false },
+{ label: 'Photo 2, back', bg: '#D9D3C9', ink: '#968469', shape: s.blazer, border: none, fault: false },
+{ label: 'Photo 3, label', bg: '#CFC8BC', ink: '#7E6E58', shape: s.shirt, border: none, fault: false },
+{ label: 'Photo 4, lining', bg: '#D4CEC4', ink: '#8C7B66', shape: s.blazer, border: none, fault: false },
+{ label: 'Photo 5, fault near pocket', bg: '#B5A58C', ink: '#7E6E58', shape: s.blazer, border: none, fault: true },
+{ label: 'Photo 6, fault inside collar', bg: '#B5A58C', ink: '#7E6E58', shape: s.blazer, border: none, fault: true }
+],
+faults: [
+{ text: 'Small pull in the fabric beside the left pocket, about 1cm.', where: 'Photo 5', photoLabel: 'Open fault photo 5', mark: 'M30 52 Q40 44 50 50 Q60 56 70 48' },
+{ text: 'Faint makeup mark inside the collar. Not visible when worn.', where: 'Photo 6', photoLabel: 'Open fault photo 6', mark: 'M38 46 Q50 40 62 48 Q52 58 40 54 Z' }
+],
+facts: [
+{ k: 'Brand', v: 'Zara' }, { k: 'Size', v: 'M (UK 12)' }, { k: 'Condition', v: 'Good' },
+{ k: 'Location', v: 'Yaba, Lagos' }, { k: 'Delivery size', v: 'Small parcel' }, { k: 'Listed', v: '2 days ago' }
+],
+badges: [
+{ label: 'Email verified', icon: 'M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 7l-10 6L2 7' },
+{ label: 'Phone verified', icon: 'M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM11 18h2' },
+{ label: 'ID verified', icon: 'M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM8 10a2 2 0 1 0 0 4a2 2 0 1 0 0-4M14 10h4M14 14h4' }
+],
+more: [
+{ price: '₦8,500', title: 'Zara linen shirt, sand', size: 'M', cond: 'Like new', bg: '#D9D3C9', ink: '#8C7B66', shape: s.shirt },
+{ price: '₦14,000', title: 'Mango satin slip dress', size: 'UK 10', cond: 'Like new', bg: '#E5DED6', ink: '#7A2E3A', shape: s.dress },
+{ price: '₦12,500', title: 'Charles & Keith mini bag', size: 'One size', cond: 'Good', bg: '#CFC6BA', ink: '#2A2724', shape: s.bag },
+{ price: '₦9,500', title: 'H&M wide-leg trousers, black', size: 'UK 12', cond: 'Good', bg: '#D3D6D2', ink: '#1E1E20', shape: s.jeans },
+{ price: '₦16,000', title: 'Steve Madden block heels', size: 'UK 6', cond: 'Like new', bg: '#D6D0C4', ink: '#5E3F2A', shape: s.shoe },
+{ price: '₦6,000', title: 'Shein ribbed top, cream', size: 'M', cond: 'Fair', bg: '#E2DBD0', ink: '#CDBFA8', shape: s.shirt }
+]
+};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oya search results with filters open</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#15110E}
+a{color:#FF7A45}a:hover{color:#FF9466}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 1500px; overflow: hidden; background: #15110E; color: #FDF3E7; font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; font-variant-numeric: tabular-nums">
+
+<div style="display: flex; flex-direction: column">
+<header style="display: flex; align-items: center; gap: 4px; padding: 8px 12px 8px 4px">
+<a href="Home.dc.html" aria-label="Back" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #FDF3E7"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.back}}"></path></svg></a>
+<label style="flex: 1; height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 8px; background: #26211C; border: 1px solid #3D3630"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#BDB4A8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.search}}"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden">Search</span><input value="sneakers" style="flex: 1; min-width: 0; border: 0; background: transparent; color: #FDF3E7; font: 400 16px 'IBM Plex Sans', sans-serif; outline: none"></label>
+</header>
+<div style="display: flex; gap: 8px; padding: 4px 16px 12px; overflow-x: auto">
+<button style="flex: 0 0 auto; height: 44px; padding: 0 12px; display: flex; align-items: center; gap: 8px; border-radius: 8px; border: 1px solid #FF5A1F; background: rgba(255,90,31,0.14); color: #FDF3E7; font: 500 14px 'IBM Plex Sans', sans-serif"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.sliders}}"></path></svg>Filters<span style="min-width: 20px; height: 20px; border-radius: 4px; background: #FF5A1F; color: #15110E; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center">4</span></button>
+<button style="flex: 0 0 auto; height: 44px; padding: 0 12px; border-radius: 8px; border: 1px solid #3D3630; background: #1D1915; color: #FDF3E7; font: 500 14px 'IBM Plex Sans', sans-serif">Shoes</button>
+<button style="flex: 0 0 auto; height: 44px; padding: 0 12px; border-radius: 8px; border: 1px solid #3D3630; background: #1D1915; color: #FDF3E7; font: 500 14px 'IBM Plex Sans', sans-serif">UK 9</button>
+<button style="flex: 0 0 auto; height: 44px; padding: 0 12px; border-radius: 8px; border: 1px solid #3D3630; background: #1D1915; color: #FDF3E7; font: 500 14px 'IBM Plex Sans', sans-serif">Lagos</button>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 0 16px 8px">
+<span style="font-size: 14px; color: #BDB4A8">128 results</span>
+<button style="height: 44px; display: flex; align-items: center; gap: 4px; border: 0; background: transparent; color: #FDF3E7; font: 500 14px 'IBM Plex Sans', sans-serif">Sort: Newest<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.chevD}}"></path></svg></button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; padding: 0 16px">
+<sc-for list="{{results}}" as="item" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="aspect-ratio: 4 / 5; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: {{item.bg}}"><svg viewBox="0 0 100 100" style="width: 60%; height: 60%" aria-hidden="true"><path d="{{item.shape}}" fill="{{item.ink}}"></path></svg></span>
+<span style="font-size: 16px; font-weight: 600; color: #FF7A45">{{item.price}}</span>
+<span style="font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{item.title}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+
+<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(8,7,6,0.72)"></div>
+
+<section role="dialog" aria-label="Filter and sort" style="position: absolute; left: 0; right: 0; bottom: 0; top: 150px; display: flex; flex-direction: column; background: #26211C; border-radius: 16px 16px 0 0; box-shadow: 0 -12px 32px rgba(0,0,0,0.5)">
+<div style="align-self: center; width: 36px; height: 4px; border-radius: 2px; background: #5A544D; margin-top: 8px"></div>
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 4px 8px 4px 20px; border-bottom: 1px solid #3D3630">
+<h2 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 22px">Filter and sort</h2>
+<button aria-label="Close filters" style="width: 44px; height: 44px; border: 0; background: transparent; color: #FDF3E7; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.x}}"></path></svg></button>
+</div>
+
+<div style="flex: 1; display: flex; flex-direction: column; gap: 22px; padding: 18px 20px; overflow: hidden">
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="4">
+<fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 10px">
+<legend style="padding: 0 0 10px; font-size: 15px; font-weight: 600">{{g.name}}</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{g.opts}}" as="o" hint-placeholder-count="4">
+<button aria-pressed="{{o.on}}" style="{{o.style}}">{{o.label}}</button>
+</sc-for>
+</div>
+</fieldset>
+</sc-for>
+
+<fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 10px">
+<legend style="padding: 0 0 10px; font-size: 15px; font-weight: 600">Price range</legend>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #BDB4A8">Min (₦)<input value="20,000" inputmode="numeric" style="height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #3D3630; background: #1D1915; color: #FDF3E7; font: 400 16px 'IBM Plex Sans', sans-serif"></label>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #BDB4A8">Max (₦)<input value="80,000" inputmode="numeric" style="height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #3D3630; background: #1D1915; color: #FDF3E7; font: 400 16px 'IBM Plex Sans', sans-serif"></label>
+</div>
+</fieldset>
+
+<fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 10px">
+<legend style="padding: 0 0 10px; font-size: 15px; font-weight: 600">Location</legend>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #BDB4A8">State<span style="height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #3D3630; background: #1D1915; color: #FDF3E7; font-size: 16px; display: flex; align-items: center; justify-content: space-between">Lagos<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#BDB4A8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.chevD}}"></path></svg></span></label>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #BDB4A8">Area<span style="height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #3D3630; background: #1D1915; color: #9C9387; font-size: 16px; display: flex; align-items: center; justify-content: space-between">Any area<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#BDB4A8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.chevD}}"></path></svg></span></label>
+</div>
+</fieldset>
+
+<sc-for list="{{groups2}}" as="g" hint-placeholder-count="2">
+<fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 10px">
+<legend style="padding: 0 0 10px; font-size: 15px; font-weight: 600">{{g.name}}</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{g.opts}}" as="o" hint-placeholder-count="3">
+<button aria-pressed="{{o.on}}" style="{{o.style}}">{{o.label}}</button>
+</sc-for>
+</div>
+</fieldset>
+</sc-for>
+</div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px; padding: 12px 16px 16px; border-top: 1px solid #3D3630; background: #26211C">
+<button style="height: 48px; border: 1px solid #4D453E; border-radius: 6px; background: transparent; color: #FDF3E7; font: 600 16px 'IBM Plex Sans', sans-serif">Clear all</button>
+<button style="height: 48px; border: 0; border-radius: 6px; background: #FF5A1F; color: #15110E; font: 600 16px 'IBM Plex Sans', sans-serif">Show 42 results</button>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1500}}'>
+class Component extends DCLogic {
+renderVals() {
+const i = {
+search: 'M11 3a8 8 0 1 0 0 16a8 8 0 1 0 0-16M21 21l-4.3-4.3', back: 'M19 12H5M12 19l-7-7 7-7',
+sliders: 'M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6', chevD: 'm6 9 6 6 6-6', x: 'M18 6 6 18M6 6l12 12'
+};
+const shoe = 'M10 64 Q12 50 24 47 L38 44 Q47 55 60 53 L74 57 Q89 61 91 71 L91 77 L10 77 Z';
+const base = "height: 44px; padding: 0 12px; border-radius: 8px; font: 500 14px 'IBM Plex Sans', sans-serif; ";
+const off = base + 'border: 1px solid #3D3630; background: #1D1915; color: #FDF3E7';
+const on = base + 'border: 1px solid #FF5A1F; background: #3A2418; color: #FDF3E7';
+const g = (name, labels, picked) => ({ name, opts: labels.map((l) => ({ label: l, on: picked.indexOf(l) > -1, style: picked.indexOf(l) > -1 ? on : off })) });
+return {
+i,
+results: [
+{ price: '₦65,000', title: 'Nike Air Max 90, black', bg: '#C8CCC5', ink: '#2F2F31', shape: shoe },
+{ price: '₦42,000', title: 'New Balance 550, white green', bg: '#D9D3C9', ink: '#FDF3E7', shape: shoe },
+{ price: '₦28,500', title: 'Adidas Samba OG', bg: '#D6D0C4', ink: '#1E1E20', shape: shoe },
+{ price: '₦54,000', title: 'Nike Dunk Low, panda', bg: '#C8CCC5', ink: '#FDF3E7', shape: shoe }
+],
+groups: [
+g('Sort by', ['Newest', 'Price low to high', 'Price high to low', 'Nearest'], ['Newest']),
+g('Category', ['Women', 'Men', 'Shoes', 'Bags', 'Accessories', 'Kids'], ['Shoes']),
+g('Size', ['UK 7', 'UK 8', 'UK 9', 'UK 10', 'UK 11'], ['UK 9']),
+g('Brand', ['Nike', 'Adidas', 'New Balance', 'Tunde Kicks', 'More brands'], []),
+g('Condition', ['New with tags', 'New without tags', 'Like new', 'Good', 'Fair'], ['Like new', 'Good'])
+],
+groups2: [
+g('Seller type', ['Personal', 'Business'], []),
+g('Delivery', ['Rider delivery', 'Pickup, paid on Oya'], ['Rider delivery'])
+]
+};
+}
+}
+</script>
+</body>
+</html>

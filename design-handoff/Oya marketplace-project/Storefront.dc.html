@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oya business storefront, mobile</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#15110E}
+a{color:#FF7A45}a:hover{color:#FF9466}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 1700px; box-sizing: border-box; background: #15110E; color: #FDF3E7; font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; font-variant-numeric: tabular-nums; display: flex; flex-direction: column">
+
+<div style="position: relative; height: 168px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2px">
+<span style="display: flex; align-items: center; justify-content: center; background: #E2DBD0"><svg viewBox="0 0 100 100" width="70" height="70" aria-hidden="true"><path d="{{s.dress}}" fill="#B4532A"></path></svg></span>
+<span style="display: flex; align-items: center; justify-content: center; background: #D8DCDA"><svg viewBox="0 0 100 100" width="70" height="70" aria-hidden="true"><path d="{{s.dress}}" fill="#2F5E73"></path></svg></span>
+<span style="display: flex; align-items: center; justify-content: center; background: #E5DED6"><svg viewBox="0 0 100 100" width="70" height="70" aria-hidden="true"><path d="{{s.shirt}}" fill="#C08A2E"></path></svg></span>
+<span style="display: flex; align-items: center; justify-content: center; background: #D9D3C9"><svg viewBox="0 0 100 100" width="70" height="70" aria-hidden="true"><path d="{{s.dress}}" fill="#1F3B2E"></path></svg></span>
+<div style="position: absolute; top: 8px; left: 8px; right: 8px; display: flex; justify-content: space-between">
+<a href="Listing.dc.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 8px; background: rgba(21,17,14,0.82); display: flex; align-items: center; justify-content: center; color: #FDF3E7"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.back}}"></path></svg></a>
+<button aria-label="Share storefront" style="width: 44px; height: 44px; border: 0; border-radius: 8px; background: rgba(21,17,14,0.82); display: flex; align-items: center; justify-content: center; color: #FDF3E7"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.share}}"></path></svg></button>
+</div>
+</div>
+
+<section style="padding: 0 16px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: flex-end; justify-content: space-between; margin-top: -36px">
+<div style="width: 80px; height: 80px; border-radius: 12px; background: #FF5A1F; color: #15110E; box-shadow: 0 0 0 4px #15110E; display: flex; align-items: center; justify-content: center; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 700; font-size: 30px; letter-spacing: -0.02em">OS</div>
+<div style="display: flex; gap: 8px">
+<a href="Chat.dc.html" aria-label="Message Orí Studio" style="width: 48px; height: 44px; border: 1px solid #4D453E; border-radius: 6px; background: #26211C; display: flex; align-items: center; justify-content: center; color: #FDF3E7"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.chat}}"></path></svg></a>
+<button style="height: 44px; padding: 0 22px; border: 0; border-radius: 6px; background: #FF5A1F; color: #15110E; font: 600 15px 'IBM Plex Sans', sans-serif">Follow</button>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 8px">
+<h1 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 28px; line-height: 32px; letter-spacing: -0.01em">Orí Studio</h1>
+<span style="font-size: 11px; font-weight: 500; color: #BDB4A8; border: 1px solid #3D3630; border-radius: 4px; padding: 1px 6px">Business</span>
+</div>
+<span style="font-size: 14px; color: #9C9387">@oristudio · Surulere, Lagos</span>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 22px; color: #E4DED5">Ankara and adire womenswear cut in our Surulere studio. Small runs, new drops every second Friday. Sizes UK 8 to 18.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{badges}}" as="b" hint-placeholder-count="3">
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; padding: 4px 8px 4px 6px; border-radius: 6px; background: #26211C"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#7CC49A" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{b.icon}}"></path></svg>{{b.label}}</span>
+</sc-for>
+</div>
+<div style="display: flex; gap: 4px; margin-left: -10px">
+<a href="#instagram" style="height: 44px; display: flex; align-items: center; gap: 6px; padding: 0 10px; color: #FDF3E7; text-decoration: none; font-size: 14px"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.insta}}"></path></svg>Instagram</a>
+<a href="#tiktok" style="height: 44px; display: flex; align-items: center; gap: 6px; padding: 0 10px; color: #FDF3E7; text-decoration: none; font-size: 14px"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.note}}"></path></svg>TikTok</a>
+<a href="#web" style="height: 44px; display: flex; align-items: center; gap: 6px; padding: 0 10px; color: #FDF3E7; text-decoration: none; font-size: 14px"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.globe}}"></path></svg>oristudio.ng</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 14px 0; border-top: 1px solid #302A24; border-bottom: 1px solid #302A24">
+<sc-for list="{{stats}}" as="st" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 2px; align-items: flex-start">
+<span style="font-size: 18px; font-weight: 600">{{st.v}}</span>
+<span style="font-size: 12px; line-height: 16px; color: #9C9387">{{st.k}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<div role="tablist" aria-label="Storefront sections" style="display: flex; padding: 0 16px; gap: 4px; border-bottom: 1px solid #302A24; margin-top: 8px">
+<button role="tab" aria-selected="true" style="height: 48px; padding: 0 12px; border: 0; border-bottom: 2px solid #FF5A1F; background: transparent; color: #FDF3E7; font: 600 15px 'IBM Plex Sans', sans-serif">Shop 48</button>
+<button role="tab" aria-selected="false" style="height: 48px; padding: 0 12px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: #BDB4A8; font: 500 15px 'IBM Plex Sans', sans-serif">New in</button>
+<button role="tab" aria-selected="false" style="height: 48px; padding: 0 12px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: #BDB4A8; font: 500 15px 'IBM Plex Sans', sans-serif">Sold</button>
+<button role="tab" aria-selected="false" style="height: 48px; padding: 0 12px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: #BDB4A8; font: 500 15px 'IBM Plex Sans', sans-serif">Reviews 86</button>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; padding: 16px 16px 32px">
+<sc-for list="{{items}}" as="item" hint-placeholder-count="6">
+<div style="position: relative; display: flex; flex-direction: column">
+<a href="Listing.dc.html" style="display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: #FDF3E7">
+<span style="aspect-ratio: 4 / 5; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: {{item.bg}}"><svg viewBox="0 0 100 100" style="width: 60%; height: 60%" aria-hidden="true"><path d="{{item.shape}}" fill="{{item.ink}}"></path></svg></span>
+<span style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 16px; font-weight: 600; color: #FF7A45">{{item.price}}</span>
+<span style="font-size: 14px; line-height: 20px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{item.title}}</span>
+<span style="font-size: 12px; color: #9C9387">{{item.size}} · {{item.cond}}</span>
+</span>
+</a>
+<button aria-label="{{item.favLabel}}" style="position: absolute; right: 2px; top: 2px; height: 44px; padding: 6px; border: 0; background: transparent; display: flex; align-items: center"><span style="height: 30px; padding: 0 8px; border-radius: 6px; background: rgba(21,17,14,0.82); display: flex; align-items: center; gap: 5px; color: #FDF3E7; font: 500 12px 'IBM Plex Sans', sans-serif"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#FDF3E7" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.heart}}"></path></svg>{{item.favs}}</span></button>
+</div>
+</sc-for>
+</div>
+
+<nav aria-label="Main" style="margin-top: auto; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); height: 72px; background: #1D1915; border-top: 1px solid #302A24">
+<a href="Home.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #BDB4A8; font-size: 11px; font-weight: 500"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.home}}"></path></svg>Home</a>
+<a href="Search.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #FF7A45; font-size: 11px; font-weight: 600"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.compass}}"></path></svg>Explore</a>
+<a href="ListPhotos.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #FDF3E7; font-size: 11px; font-weight: 600"><span style="width: 58px; height: 36px; box-sizing: border-box; padding-left: 10px; border-radius: 0 8px 8px 0; display: flex; align-items: center; justify-content: center; color: #15110E; background: radial-gradient(circle at 11px 50%, #15110E 2.5px, transparent 3px), #FF5A1F; clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 5v14M5 12h14"></path></svg></span>Sell</a>
+<a href="Home.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #BDB4A8; font-size: 11px; font-weight: 500"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.heart}}"></path></svg>Favourites</a>
+<a href="Wallet.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #BDB4A8; font-size: 11px; font-weight: 500"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.user}}"></path></svg>Profile</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1700}}'>
+class Component extends DCLogic {
+renderVals() {
+const i = {
+back: 'M19 12H5M12 19l-7-7 7-7', share: 'M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8M16 6l-4-4-4 4M12 2v13',
+chat: 'M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.7A8.4 8.4 0 1 1 21 11.5z',
+heart: 'M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z',
+insta: 'M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zM12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M17.5 6.5h.01',
+note: 'M9 18V5l12-2v13M9 15a3 3 0 1 0 0 6a3 3 0 1 0 0-6M21 13a3 3 0 1 0 0 6a3 3 0 1 0 0-6',
+globe: 'M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20',
+home: 'M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z', compass: 'M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36z',
+plus: 'M12 5v14M5 12h14', user: 'M12 4a4 4 0 1 0 0 8a4 4 0 1 0 0-8M4 21a8 8 0 0 1 16 0'
+};
+const s = {
+shirt: 'M30 20 L42 13 Q50 22 58 13 L70 20 L86 34 L76 45 L68 40 L68 88 L32 88 L32 40 L24 45 L14 34 Z',
+dress: 'M41 10 L59 10 L57 27 L65 40 L80 90 L20 90 L35 40 L43 27 Z',
+kids: 'M34 30 L44 25 Q50 31 56 25 L66 30 L76 40 L69 47 L63 44 L63 78 L37 78 L37 44 L31 47 L24 40 Z',
+jeans: 'M31 10 L69 10 L73 90 L56 90 L50 42 L44 90 L27 90 Z'
+};
+const it = (o) => Object.assign({}, o, { favLabel: 'Save ' + o.title + ', ' + o.favs + ' saves' });
+return {
+i, s,
+badges: [
+{ label: 'Registered business', icon: 'M5 2h14a1 1 0 0 1 1 1v19H4V3a1 1 0 0 1 1-1zM9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01' },
+{ label: 'Phone verified', icon: 'M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM11 18h2' },
+{ label: 'Email verified', icon: 'M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 7l-10 6L2 7' }
+],
+stats: [ { v: '4.9', k: '86 ratings' }, { v: '312', k: 'Items sold' }, { v: '1,208', k: 'Followers' }, { v: '2 hrs', k: 'Typical reply' } ],
+items: [
+it({ price: '₦24,000', title: 'Ankara wrap dress, rust', size: 'UK 12', cond: 'New with tags', favs: 18, bg: '#E2DBD0', ink: '#B4532A', shape: s.dress }),
+it({ price: '₦19,500', title: 'Adire two-piece set, indigo', size: 'UK 10', cond: 'New with tags', favs: 9, bg: '#D8DCDA', ink: '#2F5E73', shape: s.dress }),
+it({ price: '₦15,000', title: 'Ankara boxy shirt, mustard', size: 'UK 14', cond: 'New with tags', favs: 6, bg: '#E5DED6', ink: '#C08A2E', shape: s.shirt }),
+it({ price: '₦27,500', title: 'Adire maxi dress, forest', size: 'UK 16', cond: 'New with tags', favs: 21, bg: '#D9D3C9', ink: '#1F3B2E', shape: s.dress }),
+it({ price: '₦12,000', title: 'Wide-leg Ankara trousers', size: 'UK 10', cond: 'New without tags', favs: 4, bg: '#E2DBD0', ink: '#8A2B1F', shape: s.jeans }),
+it({ price: '₦8,000', title: 'Kids adire top, indigo', size: '4 to 5 yrs', cond: 'New with tags', favs: 3, bg: '#CBD0CF', ink: '#2F5E73', shape: s.kids })
+]
+};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oya, Empty state, no orders</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#15110E}
+a{color:#FF7A45}a:hover{color:#FF9466}
+@keyframes oya-spin{to{transform:rotate(360deg)}}
+.oya-spin{animation:oya-spin 1.4s linear infinite}
+@media (prefers-reduced-motion: reduce){.oya-spin{animation-duration:4s}}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; overflow: hidden; box-sizing: border-box; background: #15110E; color: #FDF3E7; font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; font-variant-numeric: tabular-nums; display: flex; flex-direction: column">
+
+<header style="display: flex; align-items: center; gap: 4px; min-height: 60px; padding: 0 6px 0 4px; border-bottom: 1px solid #302A24;"><a href="Profile.dc.html" aria-label="Back" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #FDF3E7"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg></a><div style="flex: 1; display: flex; flex-direction: column; min-width: 0"><span style="font-size: 17px; font-weight: 600; line-height: 22px">Orders</span></div><span style="width: 44px"></span></header>
+
+<div style="flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 16px">
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 24px; border-radius: 12px; background: #FDF3E7; color: #15110E"><div style="display: flex; justify-content: center"><svg viewBox="0 0 160 110" width="160" height="110" aria-hidden="true" style="display: block"><path d="M6 18 Q34 10 52 44" fill="none" stroke="#15110E" stroke-width="3.5" stroke-linecap="round"></path><g transform="rotate(-8 95 60)"><path d="M48 28 H140 Q150 28 150 38 V82 Q150 92 140 92 H48 L26 60 Z" fill="#FF5A1F"></path><circle cx="52" cy="60" r="7" fill="#FDF3E7"></circle><g transform="translate(82 36) scale(2)" fill="none" stroke="#15110E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"></path></g></g></svg></div><h1 style="margin: 0; text-align: center; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 26px; line-height: 1.15">No orders yet</h1><p style="margin: 0; text-align: center; font-size: 15px; line-height: 22px; color: #5C5249">When you buy something, you'll follow it here from payment to your door.</p><a href="Home.dc.html" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 18px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; background: #15110E; color: #FDF3E7; border: 0; font: 600 16px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; text-decoration: none">Browse New today</a></div>
+</div>
+<nav aria-label="Main" style="margin-top: auto; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); height: 72px; flex-shrink: 0; background: #1D1915; border-top: 1px solid #302A24"><a href="Home.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #BDB4A8; font-size: 11px; font-weight: 500"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"></path></svg>Home</a><a href="Search.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #BDB4A8; font-size: 11px; font-weight: 500"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36z"></path></svg>Explore</a><a href="ListPhotos.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #FDF3E7; font-size: 11px; font-weight: 600"><span style="width: 58px; height: 36px; box-sizing: border-box; padding-left: 10px; border-radius: 0 8px 8px 0; display: flex; align-items: center; justify-content: center; color: #15110E; background: radial-gradient(circle at 11px 50%, #15110E 2.5px, transparent 3px), #FF5A1F; clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 5v14M5 12h14"></path></svg></span>Sell</a><a href="EmptyFavourites.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #BDB4A8; font-size: 11px; font-weight: 500"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>Favourites</a><a href="Profile.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #FF7A45; font-size: 11px; font-weight: 600"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 4a4 4 0 1 0 0 8a4 4 0 1 0 0-8M4 21a8 8 0 0 1 16 0"></path></svg>Profile</a></nav>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

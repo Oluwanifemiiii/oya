@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oya, Account suspended</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#15110E}
+a{color:#FF7A45}a:hover{color:#FF9466}
+.d-only{display:none !important}
+@media (min-width: 900px){.d-only{display:flex !important}.m-only{display:none !important}}
+@keyframes oya-spin{to{transform:rotate(360deg)}}
+.oya-spin{animation:oya-spin 1.4s linear infinite}
+@media (prefers-reduced-motion: reduce){.oya-spin{animation-duration:4s}}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; min-height: 900px; box-sizing: border-box; background: #15110E; color: #FDF3E7; font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; font-variant-numeric: tabular-nums; display: flex; flex-direction: column">
+
+<div style="display: flex; justify-content: center; padding: 20px 0 0"><svg viewBox="0 0 400 150" width="91" height="34" role="img" aria-label="Oya" style="flex-shrink: 0; display: block"><g transform="rotate(-7 200 75)"><path d="M50 25 H370 Q385 25 385 40 V110 Q385 125 370 125 H50 L14 75 Z" fill="#FF5A1F"></path><circle cx="92" cy="80" r="27" fill="#15110E"></circle><circle cx="92" cy="80" r="11" fill="#FDF3E7"></circle><path d="M132 60 L150 87 M172 60 L142 118" fill="none" stroke="#15110E" stroke-width="15" stroke-linecap="round"></path><circle cx="205" cy="83" r="17" fill="none" stroke="#15110E" stroke-width="14"></circle><path d="M226 60 V104" fill="none" stroke="#15110E" stroke-width="14" stroke-linecap="round"></path><circle cx="250" cy="100" r="7" fill="#FDF3E7"></circle><path d="M285 84 A11 11 0 1 0 285 97" fill="none" stroke="#15110E" stroke-width="8" stroke-linecap="round"></path><circle cx="305" cy="90" r="11" fill="none" stroke="#15110E" stroke-width="8"></circle><path d="M326 102 V86 M326 91 Q326 80 335 80 Q344 80 344 90 V102 M344 90 Q344 80 353 80 Q362 80 362 90 V102" fill="none" stroke="#15110E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M10 34 Q58 36 95 84" fill="none" stroke="#FDF3E7" stroke-width="5" stroke-linecap="round"></path></g></svg></div>
+<div style="display: flex; flex-direction: column; gap: 18px; padding: 24px 16px">
+<span style="width: 52px; height: 52px; border-radius: 12px; background: rgba(240,130,115,0.14); display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F08273" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20M4.9 4.9l14.2 14.2"></path></svg></span>
+<h1 style="margin: 0; font-family: 'Jost', 'Futura', 'Trebuchet MS', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.15; letter-spacing: -0.01em">Your account is suspended</h1>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #BDB4A8">Reason: listing replica items after a warning on 18 Nov (Seller Policy, section 4). Suspended Sun 29 Nov.</p>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 16px; border-radius: 12px; background: #1D1915"><h2 style="margin: 0; font-size: 15px; font-weight: 600; line-height: 1.3">What happens now</h2><div style="display: flex; flex-direction: column; gap: 10px"><span style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 21px"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#BDB4A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20M12 16v-4M12 8h.01"></path></svg><span>Open orders that haven't shipped are cancelled and buyers refunded.</span></span><span style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 21px"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#BDB4A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20M12 16v-4M12 8h.01"></path></svg><span>Orders already on the way finish as normal.</span></span><span style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 21px"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#BDB4A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20M12 16v-4M12 8h.01"></path></svg><span>Your available balance of ₦12,400 is paid out after a review, within [X days].</span></span></div></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #BDB4A8">You can appeal once. A different team member reviews it, usually within 3 working days.</p>
+<button style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 18px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; background: #FF5A1F; color: #15110E; border: 0; font: 600 16px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; text-decoration: none">Appeal</button>
+<a href="SupportTopics.dc.html" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 18px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; background: #26211C; color: #FDF3E7; border: 1px solid #4D453E; font: 600 16px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; text-decoration: none">Contact Oya Support</a>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

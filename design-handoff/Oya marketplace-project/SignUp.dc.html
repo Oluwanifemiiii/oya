@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oya, Sign up</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#15110E}
+a{color:#FF7A45}a:hover{color:#FF9466}
+@keyframes oya-spin{to{transform:rotate(360deg)}}
+.oya-spin{animation:oya-spin 1.4s linear infinite}
+@media (prefers-reduced-motion: reduce){.oya-spin{animation-duration:4s}}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; min-height: 1080px; box-sizing: border-box; background: #15110E; color: #FDF3E7; font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; font-variant-numeric: tabular-nums; display: flex; flex-direction: column">
+
+<header style="display: flex; align-items: center; gap: 4px; min-height: 60px; padding: 0 6px 0 4px; border-bottom: 1px solid #302A24;"><a href="Welcome.dc.html" aria-label="Back" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #FDF3E7"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg></a><div style="flex: 1; display: flex; flex-direction: column; min-width: 0"><span style="font-size: 17px; font-weight: 600; line-height: 22px">Create your account</span></div><span style="width: 44px"></span></header>
+<form style="display: flex; flex-direction: column; gap: 18px; padding: 20px 16px 24px">
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f1" style="font-size: 14px; font-weight: 500; color: #FDF3E7">Full name</label><div style="display: flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 1px solid #3D3630; background: #26211C"><input id="f1" type="text" value="Halima Bello" placeholder="" style="flex: 1; min-width: 0; height: 46px; border: 0; padding: 0; background: transparent; color: #FDF3E7; font: 400 16px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; outline: none"></div></div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f2" style="font-size: 14px; font-weight: 500; color: #FDF3E7">Email</label><div style="display: flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 1px solid #3D3630; background: #26211C"><input id="f2" type="email" value="halima.b@example.com" placeholder="" style="flex: 1; min-width: 0; height: 46px; border: 0; padding: 0; background: transparent; color: #FDF3E7; font: 400 16px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; outline: none"></div></div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f3" style="font-size: 14px; font-weight: 500; color: #FDF3E7">Phone number</label><div style="display: flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 1px solid #3D3630; background: #26211C"><span style="font-size: 16px; color: #BDB4A8; padding-right: 10px; margin-right: 10px; border-right: 1px solid #3D3630">+234</span><input id="f3" type="text" value="809 551 2034" placeholder="" inputmode="tel" style="flex: 1; min-width: 0; height: 46px; border: 0; padding: 0; background: transparent; color: #FDF3E7; font: 400 16px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; outline: none"></div><span style="font-size: 12px; line-height: 16px; color: #9C9387">We'll text a code to confirm it</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f4" style="font-size: 14px; font-weight: 500; color: #FDF3E7">Password</label><div style="display: flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 2px solid #FF5A1F; background: #26211C"><input id="f4" type="password" value="" placeholder="At least 8 characters" style="flex: 1; min-width: 0; height: 46px; border: 0; padding: 0; background: transparent; color: #FDF3E7; font: 400 16px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; outline: none"><button type="button" aria-label="Show password" style="width: 44px; height: 44px; margin-right: -10px; border: 0; background: transparent; color: #BDB4A8; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6"></path></svg></button></div><span style="font-size: 12px; line-height: 16px; color: #9C9387">At least 8 characters with one number</span></div>
+<label style="display: flex; gap: 12px; align-items: flex-start; min-height: 44px; font-size: 14px; line-height: 20px; color: #BDB4A8"><input type="checkbox" style="width: 20px; height: 20px; margin: 0; flex-shrink: 0; accent-color: #FF5A1F"><span>I agree to the <a href="#terms">Terms of Use</a> and <a href="#privacy">Privacy Policy</a>.</span></label>
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 12px; background: #1D1915"><span style="display: flex; gap: 8px; align-items: center; font-size: 14px; font-weight: 600"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#BDB4A8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M5 11h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zM7 11V7a5 5 0 0 1 10 0v4"></path></svg>What we collect and why</span><p style="margin: 0; font-size: 13px; line-height: 1.5; color: #BDB4A8">Your name, email and phone run your account, let riders and sellers reach you about orders, and help us stop fraud. Your full address is shared only with the seller and rider of an order you pay for.</p></div>
+</form>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 12px; padding: 12px 16px 16px; background: #1D1915; border-top: 1px solid #302A24; flex-shrink: 0"><a href="EmailSent.dc.html" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 18px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; background: #FF5A1F; color: #15110E; border: 0; font: 600 16px 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; text-decoration: none">Create account</a><span style="text-align: center; font-size: 14px; color: #BDB4A8">Already on Oya? <a href="LogIn.dc.html">Log in</a></span></div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

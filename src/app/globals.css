@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* Oya design system v2 "The Tag". Source: design-handoff/Oya marketplace-project/Main.dc.html */
+@theme {
+  /* Surfaces */
+  --color-ink: #15110e;          /* bg/0: page */
+  --color-surface-1: #1d1915;    /* cards, tab bar */
+  --color-surface-2: #26211c;    /* inputs, raised */
+  --color-surface-3: #302a24;    /* sheets, toasts */
+  --color-line: #3d3630;         /* dividers, borders */
+  --color-line-strong: #4d453e;  /* secondary button border, pending dots */
+  --color-cream: #fdf3e7;        /* light cards, support thread, empty states */
+
+  /* Text */
+  --color-text: #fdf3e7;         /* primary, 17:1 on ink */
+  --color-text-2: #bdb4a8;       /* secondary, 9.3:1 */
+  --color-text-3: #9c9387;       /* tertiary, 5.1:1 on surface-2 */
+  --color-text-disabled: #6e675f;
+  --color-on-cream-2: #5c5249;   /* secondary text on cream, 7:1 */
+
+  /* Accent: the only accent. Text on orange is always ink. */
+  --color-oya: #ff5a1f;
+  --color-oya-pressed: #e5500f;
+  --color-oya-text: #ff7a45;     /* prices, links */
+  --color-oya-tint: #3a2418;     /* selected, own chat bubble */
+  --color-oya-deep: #d93f0b;     /* orange text on cream, 18px bold+ or 24px+ only */
+
+  /* Status */
+  --color-success: #7cc49a;
+  --color-warning: #e5b95f;
+  --color-error: #f08273;
+
+  /* Type: Jost for headings, IBM Plex Sans for everything else (set in layout.tsx) */
+  --font-display: var(--font-jost), "Futura", "Trebuchet MS", sans-serif;
+  --font-sans: var(--font-plex), "Helvetica Neue", Arial, sans-serif;
+
+  /* Radius */
+  --radius-xs: 4px;      /* condition labels, tags */
+  --radius-sm: 6px;      /* buttons, badges */
+  --radius-md: 8px;      /* inputs, chips */
+  --radius-lg: 12px;     /* cards */
+  --radius-sheet: 16px;  /* sheet top corners */
+
+  /* Motion: 120 to 200ms ease-out, nothing scroll-driven */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-eyelet: eyelet-turn 1.4s linear infinite;
+  --animate-toast-in: toast-in 160ms var(--ease-out);
+
+  @keyframes eyelet-turn { to { transform: rotate(360deg); } }
+  @keyframes toast-in { from { transform: translateY(12px); opacity: 0; } to { transform: none; opacity: 1; } }
+}
+
+@layer base {
+  html { background: var(--color-ink); color: var(--color-text); font-family: var(--font-sans); }
+  body { min-height: 100dvh; -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums; }
+  h1, h2 { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.01em; }
+  a { color: var(--color-oya-text); }
+  :focus-visible { outline: 2px solid var(--color-oya); outline-offset: 2px; }
+  ::selection { background: var(--color-oya-tint); }
+}
+
+/* Type scale from the design system */
+@utility text-display { font-family: var(--font-display); font-weight: 600; font-size: 40px; line-height: 44px; letter-spacing: -0.02em; }
+@utility text-h1 { font-family: var(--font-display); font-weight: 600; font-size: 28px; line-height: 32px; letter-spacing: -0.01em; }
+@utility text-h2 { font-family: var(--font-display); font-weight: 600; font-size: 22px; line-height: 28px; }
+@utility text-h3 { font-weight: 600; font-size: 18px; line-height: 24px; }
+@utility text-body { font-size: 16px; line-height: 24px; }
+@utility text-small { font-size: 14px; line-height: 20px; }
+@utility text-caption { font-size: 12px; line-height: 16px; font-weight: 500; }
+@utility text-price { font-size: 22px; line-height: 28px; font-weight: 600; color: var(--color-oya-text); font-variant-numeric: tabular-nums; }
+
+/* Loader slows down when the phone asks for reduced motion (spec: 4s) */
+@media (prefers-reduced-motion: reduce) {
+  :root { --animate-eyelet: eyelet-turn 4s linear infinite; --animate-toast-in: none; }
+}
