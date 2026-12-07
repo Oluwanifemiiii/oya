@@ -13,7 +13,7 @@
     "db:migrate": "drizzle-kit migrate",
     "db:setup": "tsx scripts/db-setup.ts",
     "db:studio": "drizzle-kit studio",
-    "auth:schema": "npx @better-auth/cli generate --output src/db/auth-schema.ts"
+    "auth:schema": "npx -y auth@1.7 generate --config src/lib/auth/index.ts --output src/db/auth-schema.ts"
   },
   "dependencies": {
     "@neondatabase/serverless": "^0.10.4",
