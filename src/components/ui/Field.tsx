@@ -4,11 +4,12 @@ import { cn } from "@/lib/cn";
 import { Icon } from "./Icon";
 
 /* Inputs sit inside a shell so prefixes (+234) and buttons (show password) share the border and focus ring. */
-const shell =
-  "flex min-h-12 items-center rounded-md border border-line bg-surface-2 px-3.5 " +
-  "focus-within:border-2 focus-within:border-oya focus-within:px-[13px]";
-const shellError = "border-2 border-error px-[13px] focus-within:border-error";
-const shellDisabled = "border-surface-3 bg-surface-1";
+// One border style per state. cn() only joins classes, so stacking e.g. border-line and border-error
+// lets CSS order decide which wins (the error border never showed).
+const shellBase = "flex min-h-12 items-center rounded-md";
+const shellNormal = "border border-line bg-surface-2 px-3.5 focus-within:border-2 focus-within:border-oya focus-within:px-[13px]";
+const shellError = "border-2 border-error bg-surface-2 px-[13px]";
+const shellDisabled = "border border-surface-3 bg-surface-1 px-3.5";
 const input = "h-[46px] min-w-0 flex-1 border-0 bg-transparent p-0 text-base text-text outline-none placeholder:text-text-3 disabled:text-text-disabled";
 
 type FieldProps = {
@@ -40,7 +41,7 @@ export function TextField({ label, hint, error, className, prefix, suffix, id, d
   return (
     <div className={cn("flex min-w-0 flex-col gap-1.5", className)}>
       <label htmlFor={fid} className={cn("text-sm font-medium", disabled ? "text-text-disabled" : "text-text")}>{label}</label>
-      <div className={cn(shell, error && shellError, disabled && shellDisabled)}>
+      <div className={cn(shellBase, disabled ? shellDisabled : error ? shellError : shellNormal)}>
         {prefix}
         <input id={fid} disabled={disabled} aria-invalid={!!error || undefined}
           aria-describedby={hint || error ? msgId : undefined} className={input} {...rest} />
@@ -80,8 +81,8 @@ export function SelectField({ label, hint, error, className, id, children, ...re
       <label htmlFor={fid} className="text-sm font-medium text-text">{label}</label>
       <div className="relative">
         <select id={fid} aria-invalid={!!error || undefined}
-          className={cn("h-12 w-full appearance-none rounded-md border border-line bg-surface-2 pl-3.5 pr-11 text-base text-text outline-none focus:border-2 focus:border-oya",
-            error && "border-2 border-error")} {...rest}>{children}</select>
+          className={cn("h-12 w-full appearance-none rounded-md bg-surface-2 pr-11 text-base text-text outline-none",
+            error ? "border-2 border-error pl-[13px]" : "border border-line pl-3.5 focus:border-2 focus:border-oya focus:pl-[13px]")} {...rest}>{children}</select>
         <Icon name="chevD" size={20} className="pointer-events-none absolute right-3.5 top-3.5 text-text-2" />
       </div>
       <Message id={`${fid}-msg`} hint={hint} error={error} />
