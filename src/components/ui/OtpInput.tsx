@@ -31,10 +31,18 @@ export function OtpInput({ value, onChange, invalid, length = 6, disabled }: {
     <div className="grid grid-cols-6 gap-2">
       {digits.map((d, i) => (
         <input key={i} ref={(el) => { refs.current[i] = el; }} aria-label={`Digit ${i + 1}`} value={d}
-          inputMode="numeric" autoComplete={i === 0 ? "one-time-code" : "off"} maxLength={i === 0 ? length : 1}
+          inputMode="numeric" autoComplete={i === 0 ? "one-time-code" : "off"} maxLength={length}
           disabled={disabled} aria-invalid={invalid || undefined}
+          // Select on focus so typing over a filled box replaces its digit (retyping after a wrong code).
+          onFocus={(e) => e.target.select()}
           onChange={(e) => {
             const v = e.target.value.replace(/\D/g, "");
+            // One new digit next to the old one (selection lost): keep the new one.
+            if (v.length === 2 && d && v.includes(d)) {
+              setAt(i, v[0] === d ? v[1] : v[0]);
+              if (i < length - 1) refs.current[i + 1]?.focus();
+              return;
+            }
             if (v.length > 1) return fill(v, i);
             setAt(i, v);
             if (v && i < length - 1) refs.current[i + 1]?.focus();

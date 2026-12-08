@@ -13,6 +13,8 @@ export const adminRole = pgEnum("admin_role", ["super_admin", "ops", "support", 
 
 const ts = (name: string) => timestamp(name, { withTimezone: true });
 
+export type Interests = { categories?: string[]; clothingSizes?: string[]; shoeSizes?: string[] };
+
 /** Public profile: safe to show other users. 1:1 with user. */
 export const profiles = pgTable("profiles", {
   userId: text("user_id").primaryKey().references(() => user.id, { onDelete: "cascade" }),
@@ -24,6 +26,10 @@ export const profiles = pgTable("profiles", {
   area: text("area"),
   /** PRIVATE. Number typed at sign-up, waiting for the SMS code. Moves to user.phoneNumber once verified. */
   phonePending: text("phone_pending"),
+  /** Buyer onboarding picks (categories and UK sizes), used to order the feed. Empty until chosen. */
+  interests: jsonb("interests").$type<Interests>().notNull().default({}),
+  /** Set when the buyer finishes or skips onboarding, so it only shows once. */
+  onboardedAt: ts("onboarded_at"),
   termsAcceptedAt: ts("terms_accepted_at").notNull(),
   termsVersion: text("terms_version").notNull(),
   createdAt: ts("created_at").notNull().defaultNow(),

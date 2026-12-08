@@ -1,10 +1,11 @@
 import "server-only";
-import { and, eq } from "drizzle-orm";
+import { and, desc, eq, gt, sql } from "drizzle-orm";
 import { headers } from "next/headers";
 import { db } from "@/db";
-import { user } from "@/db/auth-schema";
-import { businessDetails, profiles, sellerAccounts, verifications } from "@/db/schema";
+import { account, session as sessionTable, user } from "@/db/auth-schema";
+import { adminUsers, businessDetails, profiles, sellerAccounts, verifications } from "@/db/schema";
 import { auth } from "@/lib/auth";
+import type { InterestsInput } from "@/lib/validation/interests";
 import { slugify, type BusinessDetailsInput } from "@/lib/validation/seller";
 
 /**
@@ -37,6 +38,7 @@ export async function getPublicProfile(userId: string) {
       avatarUrl: profiles.avatarUrl,
       bio: profiles.bio,
       state: profiles.state,
+      area: profiles.area,
       joinedAt: profiles.createdAt,
       sellerType: sellerAccounts.type,
       shopName: sellerAccounts.shopName,
@@ -56,6 +58,20 @@ export async function getPublicProfile(userId: string) {
     .where(and(eq(verifications.userId, userId), eq(verifications.status, "verified")));
 
   return { ...p, badges: badges.map((b) => b.kind as BadgeKind) };
+}
+
+/**
+ * A Business storefront by its slug. Public: anyone can read it, signed in or not.
+ * Built on getPublicProfile, so it can never include email, phone, owner name or business address.
+ */
+export async function getPublicStorefront(slug: string) {
+  const [row] = await db
+    .select({ userId: sellerAccounts.userId })
+    .from(sellerAccounts)
+    .where(and(eq(sellerAccounts.slug, slug), eq(sellerAccounts.type, "business"), eq(sellerAccounts.status, "active")));
+  if (!row) return null;
+  const profile = await getPublicProfile(row.userId);
+  return profile && profile.slug === slug ? profile : null;
 }
 
 /** The signed-in user's own private details. Only ever for the owner. */
@@ -193,5 +209,60 @@ export async function getMySetupProgress() {
     hasListing: false, // listings arrive in M2
     idVerified: verified.some((v) => v.kind === "id"),
     hasBank: false, // bank accounts arrive with payouts in M4
+  };
+}
+
+/* ---------- Buyer onboarding: the signed-in user's own interests ---------- */
+
+export async function getMyOnboarding() {
+  const me = await requireUser();
+  const [row] = await db.select({ interests: profiles.interests, onboardedAt: profiles.onboardedAt })
+    .from(profiles).where(eq(profiles.userId, me.id));
+  return { interests: row?.interests ?? {}, onboarded: !!row?.onboardedAt };
+}
+
+/** Saves picks (null = skipped, keep what's there) and marks onboarding done the first time. */
+export async function saveMyInterests(interests: InterestsInput | null) {
+  const me = await requireUser();
+  await db.update(profiles)
+    .set({
+      ...(interests ? { interests } : {}),
+      onboardedAt: sql`coalesce(${profiles.onboardedAt}, now())`,
+      updatedAt: new Date(),
+    })
+    .where(eq(profiles.userId, me.id));
+}
+
+/* ---------- Security: the signed-in user's own login settings and devices ---------- */
+
+/**
+ * Everything the Security screen shows. Session tokens never leave the server: devices are
+ * returned by id with a `current` flag worked out here.
+ */
+export async function getMySecurity() {
+  const s = await getSession();
+  if (!s) throw new AccessError("Not signed in");
+  const [me] = await db
+    .select({ phone: user.phoneNumber, phoneVerified: user.phoneNumberVerified, twoFactorEnabled: user.twoFactorEnabled })
+    .from(user).where(eq(user.id, s.user.id));
+  const [password] = await db
+    .select({ changedAt: account.updatedAt })
+    .from(account).where(and(eq(account.userId, s.user.id), eq(account.providerId, "credential")));
+  const rows = await db
+    .select({ id: sessionTable.id, token: sessionTable.token, userAgent: sessionTable.userAgent, lastActive: sessionTable.updatedAt })
+    .from(sessionTable)
+    .where(and(eq(sessionTable.userId, s.user.id), gt(sessionTable.expiresAt, new Date())))
+    .orderBy(desc(sessionTable.updatedAt));
+  const [staff] = await db.select({ userId: adminUsers.userId }).from(adminUsers)
+    .where(and(eq(adminUsers.userId, s.user.id), eq(adminUsers.active, true)));
+  return {
+    isStaff: !!staff, // staff can't switch two-step off
+    phone: me?.phoneVerified ? me.phone : null,
+    twoFactorEnabled: !!me?.twoFactorEnabled,
+    passwordChangedAt: password?.changedAt ?? null,
+    hasPassword: !!password,
+    devices: rows
+      .map(({ token, ...d }) => ({ ...d, current: token === s.session.token }))
+      .sort((a, b) => Number(b.current) - Number(a.current)),
   };
 }

@@ -1,7 +1,7 @@
 import { getSessionCookie } from "better-auth/cookies";
 import { NextResponse, type NextRequest } from "next/server";
 
-const PROTECTED = ["/sell", "/profile", "/wallet", "/orders", "/inbox", "/admin"];
+const PROTECTED = ["/onboarding", "/sell", "/profile", "/settings", "/wallet", "/orders", "/inbox", "/admin"];
 
 /**
  * Optimistic check only (cookie present). Real authorisation happens on the server in

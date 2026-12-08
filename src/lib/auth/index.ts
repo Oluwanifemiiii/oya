@@ -45,8 +45,15 @@ export const auth = betterAuth({
     storage: "database",
     customRules: {
       "/sign-in/email": { window: 60, max: 5 },
+      "/sign-in/phone-number": { window: 60, max: 5 },
       "/phone-number/send-otp": { window: 60 * 10, max: 3 },
       "/phone-number/verify": { window: 60 * 10, max: 5 },
+      "/two-factor/send-otp": { window: 60 * 10, max: 3 },
+      "/two-factor/verify-otp": { window: 60 * 10, max: 6 },
+      "/two-factor/verify-totp": { window: 60 * 10, max: 6 },
+      "/two-factor/verify-backup-code": { window: 60 * 10, max: 5 },
+      "/two-factor/disable": { window: 60 * 10, max: 5 },
+      "/change-password": { window: 60 * 10, max: 5 },
     },
   },
   plugins: [
@@ -62,7 +69,22 @@ export const auth = betterAuth({
         await db.update(profiles).set({ phonePending: null }).where(eq(profiles.userId, user.id));
       },
     }),
-    twoFactor({ issuer: "Oya" }),
+    twoFactor({
+      issuer: "Oya",
+      // Members: a text to their confirmed phone (Security.dc.html). Staff also get authenticator apps (AdminLogin.dc.html).
+      otpOptions: {
+        period: 10, // minutes, same as the phone check
+        allowedAttempts: 3,
+        storeOTP: "hashed",
+        sendOTP: async ({ user, otp }) => {
+          const u = user as typeof user & { phoneNumber?: string | null; phoneNumberVerified?: boolean | null };
+          const text = `Your Oya login code is ${otp}. It expires in 10 minutes. Never share this code with anyone.`;
+          // Turning it on needs a confirmed phone; email covers a number removed since.
+          if (u.phoneNumber && u.phoneNumberVerified) await sendSms(u.phoneNumber, text);
+          else await sendEmail(u.email, "Your Oya login code", text);
+        },
+      },
+    }),
     nextCookies(), // keep last
   ],
 });

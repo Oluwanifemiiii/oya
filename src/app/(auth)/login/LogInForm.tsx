@@ -40,7 +40,13 @@ export function LogInForm({ next }: { next: string }) {
         : "That email, number or password isn't right. Try again or reset your password.");
       return;
     }
-    // Staff with two-step login are sent to /two-factor by the client plugin before reaching here.
+    // Two-step verification on: the password was right but there's no session yet. The code screen finishes the log-in.
+    if (result.data && "twoFactorRedirect" in result.data && result.data.twoFactorRedirect) {
+      const methods: string[] = "twoFactorMethods" in result.data ? (result.data.twoFactorMethods as string[]) : [];
+      const method = methods.includes("totp") ? "app" : "text";
+      router.replace(`/two-factor?method=${method}&next=${encodeURIComponent(next)}`);
+      return;
+    }
     router.replace(next);
     router.refresh();
   };

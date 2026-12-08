@@ -53,7 +53,7 @@ export function VerifyPhone({ pendingPhone }: { pendingPhone: string | null }) {
     setBusy(true);
     const { error } = await authClient.phoneNumber.verify({ phoneNumber: phone, code, updatePhoneNumber: true });
     setBusy(false);
-    if (!error) { router.replace("/"); router.refresh(); return; } // TODO: /onboarding once buyer onboarding is built
+    if (!error) { router.replace("/onboarding/1"); router.refresh(); return; }
     const left = triesLeft - 1;
     setTriesLeft(left);
     setError(left > 0
