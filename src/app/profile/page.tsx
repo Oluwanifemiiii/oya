@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { TagArt } from "@/components/brand/TagArt";
 import { AppHeader } from "@/components/ui/AppHeader";
 import { ButtonLink } from "@/components/ui/Button";
 import { Icon, type IconName } from "@/components/ui/Icon";
 import { VerificationBadge, type BadgeKind } from "@/components/ui/Labels";
 import { AppFrame } from "@/components/web/AppFrame";
 import { getMySellerAccount, getPublicProfile, getSession } from "@/lib/access";
+import { isLive } from "@/lib/site-links";
 import { logOutAction } from "./actions";
 
 export const metadata = { title: "Profile" };
@@ -13,25 +15,6 @@ export const metadata = { title: "Profile" };
 const BADGE_ORDER: BadgeKind[] = ["registered_business", "id", "phone", "email"];
 const initials = (name: string) => name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]!.toUpperCase()).join("");
 const monthYear = (d: Date) => d.toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "Africa/Lagos" });
-
-/** Same tag-and-shop art as Become a seller, at card size. Tokens only. */
-function TagArt({ icon }: { icon: "tag" | "store" }) {
-  const d = icon === "tag"
-    ? "M12 2H2v10l9.3 9.3a2 2 0 0 0 2.8 0l7.2-7.2a2 2 0 0 0 0-2.8zM7 7h.01"
-    : "M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9a3 3 0 0 0 6 0a3 3 0 0 0 6 0a3 3 0 0 0 6 0M9 20v-5h6v5";
-  return (
-    <svg viewBox="0 0 160 110" width="96" height="66" aria-hidden="true" className="block shrink-0">
-      <path d="M6 18 Q34 10 52 44" fill="none" className="stroke-ink" strokeWidth="3.5" strokeLinecap="round" />
-      <g transform="rotate(-8 95 60)">
-        <path d="M48 28 H140 Q150 28 150 38 V82 Q150 92 140 92 H48 L26 60 Z" className="fill-oya" />
-        <circle cx="52" cy="60" r="7" className="fill-cream" />
-        <g transform="translate(82 36) scale(2)" fill="none" className="stroke-ink" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-          <path d={d} />
-        </g>
-      </g>
-    </svg>
-  );
-}
 
 export default async function ProfilePage() {
   const session = await getSession();
@@ -124,7 +107,9 @@ export default async function ProfilePage() {
                 <Icon name={m.icon} size={20} />
               </span>
               <span className="flex-1 text-[15px]">{m.label}</span>
-              <Icon name="chevR" size={20} className="text-text-3" />
+              {isLive(m.href)
+                ? <Icon name="chevR" size={20} className="text-text-3" />
+                : <span className="rounded-xs bg-surface-2 px-2 py-0.5 text-xs font-medium text-text-3">Soon</span>}
             </Link>
           ))}
         </nav>
